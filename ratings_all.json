@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "generated_at": "2026-12-02T01:25:58+08:00",
+  "generated_at": "2026-12-03T06:52:22+08:00",
   "price_fetched_at": "2026-08-30",
   "sources": {
    "c_iasi": "ciasi.org.cn（中保研）",
@@ -19,7 +19,7 @@
    "c_icap": 0,
    "c_gcap": 0
   },
-  "scraped_at": "2026-12-02T01:25:58+08:00"
+  "scraped_at": "2026-12-03T06:52:22+08:00"
  },
  "orgs": {
   "c_iasi": [
@@ -323,7 +323,13 @@
     "repairability": "A",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-1011.html",
-    "msrp_guide": null
+    "msrp_guide": {
+     "low": 37.88,
+     "high": 50.98,
+     "text": "37.88-50.98万",
+     "source": "autohome",
+     "fetched_at": "2026-08-30"
+    }
    },
    {
     "brand": "小米",
@@ -578,9 +584,9 @@
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-903.html",
     "msrp_guide": {
-     "low": 13.98,
-     "high": 15.68,
-     "text": "13.98-15.68万",
+     "low": 18.98,
+     "high": 24.98,
+     "text": "18.98-24.98万",
      "source": "autohome",
      "fetched_at": "2026-08-30"
     }
@@ -1111,13 +1117,7 @@
     "repairability": "G",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-757.html",
-    "msrp_guide": {
-     "low": 8.0,
-     "high": 14.59,
-     "text": "8.00-14.59万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "别克",
@@ -1265,7 +1265,13 @@
     "repairability": "M",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-787.html",
-    "msrp_guide": null
+    "msrp_guide": {
+     "low": 13.28,
+     "high": 17.28,
+     "text": "13.28-17.28万",
+     "source": "autohome",
+     "fetched_at": "2026-08-30"
+    }
    },
    {
     "brand": "极石牌",
@@ -2359,7 +2365,13 @@
     "repairability": "P",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-807.html",
-    "msrp_guide": null
+    "msrp_guide": {
+     "low": 16.98,
+     "high": 23.08,
+     "text": "16.98-23.08万",
+     "source": "autohome",
+     "fetched_at": "2026-08-30"
+    }
    },
    {
     "brand": "大众",
