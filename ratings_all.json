@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "generated_at": "2026-12-06T16:52:31+08:00",
+  "generated_at": "2026-12-07T17:49:25+08:00",
   "price_fetched_at": "2026-08-30",
   "sources": {
    "c_iasi": "ciasi.org.cn（中保研）",
@@ -19,7 +19,7 @@
    "c_icap": 0,
    "c_gcap": 0
   },
-  "scraped_at": "2026-12-06T16:52:31+08:00"
+  "scraped_at": "2026-12-07T17:49:25+08:00"
  },
  "orgs": {
   "c_iasi": [
@@ -584,9 +584,9 @@
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-903.html",
     "msrp_guide": {
-     "low": 13.98,
-     "high": 15.68,
-     "text": "13.98-15.68万",
+     "low": 18.98,
+     "high": 24.98,
+     "text": "18.98-24.98万",
      "source": "autohome",
      "fetched_at": "2026-08-30"
     }
@@ -3366,9 +3366,9 @@
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-866.html",
     "msrp_guide": {
-     "low": 34.99,
+     "low": 22.99,
      "high": 36.99,
-     "text": "34.99-36.99万",
+     "text": "22.99-36.99万",
      "source": "autohome",
      "fetched_at": "2026-08-30"
     }
