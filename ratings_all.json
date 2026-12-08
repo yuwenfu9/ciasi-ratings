@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "generated_at": "2026-12-07T17:49:25+08:00",
+  "generated_at": "2026-12-08T21:19:48+08:00",
   "price_fetched_at": "2026-08-30",
   "sources": {
    "c_iasi": "ciasi.org.cn（中保研）",
@@ -19,7 +19,7 @@
    "c_icap": 0,
    "c_gcap": 0
   },
-  "scraped_at": "2026-12-07T17:49:25+08:00"
+  "scraped_at": "2026-12-08T21:19:48+08:00"
  },
  "orgs": {
   "c_iasi": [
@@ -55,13 +55,7 @@
     "repairability": "M",
     "nev_special": "G*",
     "detail_url": "https://ciasi.org.cn/products/show-984.html",
-    "msrp_guide": {
-     "low": 12.98,
-     "high": 19.98,
-     "text": "12.98-19.98万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "本田",
@@ -75,13 +69,7 @@
     "repairability": "P",
     "nev_special": "G",
     "detail_url": "https://ciasi.org.cn/products/show-985.html",
-    "msrp_guide": {
-     "low": 19.99,
-     "high": 21.89,
-     "text": "19.99-21.89万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "腾势",
@@ -115,13 +103,7 @@
     "repairability": "M",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-994.html",
-    "msrp_guide": {
-     "low": 25.58,
-     "high": 34.68,
-     "text": "25.58-34.68万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "大众",
@@ -135,13 +117,7 @@
     "repairability": "G+",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-995.html",
-    "msrp_guide": {
-     "low": 21.79,
-     "high": 22.99,
-     "text": "21.79-22.99万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "理想",
@@ -175,13 +151,7 @@
     "repairability": "M",
     "nev_special": "G",
     "detail_url": "https://ciasi.org.cn/products/show-1003.html",
-    "msrp_guide": {
-     "low": 23.98,
-     "high": 31.98,
-     "text": "23.98-31.98万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "领克",
@@ -303,13 +273,7 @@
     "repairability": "A",
     "nev_special": "G",
     "detail_url": "https://ciasi.org.cn/products/show-1010.html",
-    "msrp_guide": {
-     "low": 17.98,
-     "high": 23.98,
-     "text": "17.98-23.98万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "梅赛德斯-奔驰",
@@ -323,13 +287,7 @@
     "repairability": "A",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-1011.html",
-    "msrp_guide": {
-     "low": 37.88,
-     "high": 50.98,
-     "text": "37.88-50.98万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "小米",
@@ -383,13 +341,7 @@
     "repairability": "A",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-972.html",
-    "msrp_guide": {
-     "low": 43.99,
-     "high": 53.99,
-     "text": "43.99-53.99万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "埃安",
@@ -443,13 +395,7 @@
     "repairability": "A",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-882.html",
-    "msrp_guide": {
-     "low": 12.68,
-     "high": 15.98,
-     "text": "12.68-15.98万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "极氪",
@@ -543,13 +489,7 @@
     "repairability": "M",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-911.html",
-    "msrp_guide": {
-     "low": 21.99,
-     "high": 30.59,
-     "text": "21.99-30.59万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "赛力斯",
@@ -563,13 +503,7 @@
     "repairability": "G",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-977.html",
-    "msrp_guide": {
-     "low": 47.98,
-     "high": 65.98,
-     "text": "47.98-65.98万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "比亚迪",
@@ -583,13 +517,7 @@
     "repairability": "M",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-903.html",
-    "msrp_guide": {
-     "low": 18.98,
-     "high": 24.98,
-     "text": "18.98-24.98万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "零跑",
@@ -623,13 +551,7 @@
     "repairability": "M",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-916.html",
-    "msrp_guide": {
-     "low": 28.99,
-     "high": 36.29,
-     "text": "28.99-36.29万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "特斯拉",
@@ -663,13 +585,7 @@
     "repairability": "G",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-978.html",
-    "msrp_guide": {
-     "low": 17.49,
-     "high": 24.69,
-     "text": "17.49-24.69万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "马自达",
@@ -703,13 +619,7 @@
     "repairability": "A",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-979.html",
-    "msrp_guide": {
-     "low": 16.45,
-     "high": 30.98,
-     "text": "16.45-30.98万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "乐道",
@@ -737,13 +647,7 @@
     "repairability": "G",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-981.html",
-    "msrp_guide": {
-     "low": 23.98,
-     "high": 30.18,
-     "text": "23.98-30.18万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "萤火虫",
@@ -771,13 +675,7 @@
     "repairability": "M",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-992.html",
-    "msrp_guide": {
-     "low": 11.99,
-     "high": 15.89,
-     "text": "11.99-15.89万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "丰田",
@@ -791,13 +689,7 @@
     "repairability": "M",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-720.html",
-    "msrp_guide": {
-     "low": 29.88,
-     "high": 39.38,
-     "text": "29.88-39.38万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "本田",
@@ -811,13 +703,7 @@
     "repairability": "M",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-721.html",
-    "msrp_guide": {
-     "low": 13.79,
-     "high": 17.99,
-     "text": "13.79-17.99万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "理想",
@@ -845,13 +731,7 @@
     "repairability": "M",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-724.html",
-    "msrp_guide": {
-     "low": 25.8,
-     "high": 28.8,
-     "text": "25.80-28.80万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "上汽飞凡",
@@ -865,13 +745,7 @@
     "repairability": "M",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-725.html",
-    "msrp_guide": {
-     "low": 17.99,
-     "high": 20.99,
-     "text": "17.99-20.99万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "起亚",
@@ -885,13 +759,7 @@
     "repairability": "P",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-726.html",
-    "msrp_guide": {
-     "low": 15.49,
-     "high": 21.79,
-     "text": "15.49-21.79万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "传祺",
@@ -939,13 +807,7 @@
     "repairability": "M",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-732.html",
-    "msrp_guide": {
-     "low": 29.99,
-     "high": 34.56,
-     "text": "29.99-34.56万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "本田",
@@ -1001,13 +863,7 @@
     "repairability": "A",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-737.html",
-    "msrp_guide": {
-     "low": 19.38,
-     "high": 30.18,
-     "text": "19.38-30.18万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "长安",
@@ -1131,13 +987,7 @@
     "repairability": "P",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-758.html",
-    "msrp_guide": {
-     "low": 16.99,
-     "high": 21.19,
-     "text": "16.99-21.19万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "智己",
@@ -1151,13 +1001,7 @@
     "repairability": "M",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-759.html",
-    "msrp_guide": {
-     "low": 33.98,
-     "high": 35.98,
-     "text": "33.98-35.98万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "福特",
@@ -1171,13 +1015,7 @@
     "repairability": "A",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-760.html",
-    "msrp_guide": {
-     "low": 22.98,
-     "high": 30.98,
-     "text": "22.98-30.98万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "日产",
@@ -1191,13 +1029,7 @@
     "repairability": "P",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-761.html",
-    "msrp_guide": {
-     "low": 12.59,
-     "high": 17.49,
-     "text": "12.59-17.49万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "星途",
@@ -1231,13 +1063,7 @@
     "repairability": "M",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-785.html",
-    "msrp_guide": {
-     "low": 17.98,
-     "high": 21.48,
-     "text": "17.98-21.48万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "本田",
@@ -1265,13 +1091,7 @@
     "repairability": "M",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-787.html",
-    "msrp_guide": {
-     "low": 13.28,
-     "high": 17.28,
-     "text": "13.28-17.28万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "极石牌",
@@ -1305,13 +1125,7 @@
     "repairability": "M",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-789.html",
-    "msrp_guide": {
-     "low": 19.99,
-     "high": 28.29,
-     "text": "19.99-28.29万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "阿维塔",
@@ -1325,13 +1139,7 @@
     "repairability": "M",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-790.html",
-    "msrp_guide": {
-     "low": 26.99,
-     "high": 70.0,
-     "text": "26.99-70.00万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "红旗",
@@ -1401,13 +1209,7 @@
     "repairability": "A",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-970.html",
-    "msrp_guide": {
-     "low": 15.98,
-     "high": 17.58,
-     "text": "15.98-17.58万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "丰田",
@@ -1421,13 +1223,7 @@
     "repairability": "M",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-723.html",
-    "msrp_guide": {
-     "low": 28.48,
-     "high": 33.28,
-     "text": "28.48-33.28万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "奥迪",
@@ -1441,13 +1237,7 @@
     "repairability": "M",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-729.html",
-    "msrp_guide": {
-     "low": 41.87,
-     "high": 66.62,
-     "text": "41.87-66.62万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "本田",
@@ -1461,13 +1251,7 @@
     "repairability": "P",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-730.html",
-    "msrp_guide": {
-     "low": 13.99,
-     "high": 17.09,
-     "text": "13.99-17.09万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "领克",
@@ -1501,13 +1285,7 @@
     "repairability": "P",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-733.html",
-    "msrp_guide": {
-     "low": 10.29,
-     "high": 13.99,
-     "text": "10.29-13.99万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "小鹏",
@@ -1535,13 +1313,7 @@
     "repairability": "P",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-743.html",
-    "msrp_guide": {
-     "low": 9.79,
-     "high": 17.79,
-     "text": "9.79-17.79万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "传祺",
@@ -1575,13 +1347,7 @@
     "repairability": "A",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-745.html",
-    "msrp_guide": {
-     "low": 6.98,
-     "high": 10.38,
-     "text": "6.98-10.38万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "现代",
@@ -1629,13 +1395,7 @@
     "repairability": "M",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-748.html",
-    "msrp_guide": {
-     "low": 144.89,
-     "high": 144.89,
-     "text": "144.89-144.89万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "理想",
@@ -1669,13 +1429,7 @@
     "repairability": "M",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-750.html",
-    "msrp_guide": {
-     "low": 27.98,
-     "high": 38.98,
-     "text": "27.98-38.98万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "大众",
@@ -1737,13 +1491,7 @@
     "repairability": "M",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-755.html",
-    "msrp_guide": {
-     "low": 7.99,
-     "high": 17.49,
-     "text": "7.99-17.49万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "零跑",
@@ -1791,13 +1539,7 @@
     "repairability": "P",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-765.html",
-    "msrp_guide": {
-     "low": 14.98,
-     "high": 22.98,
-     "text": "14.98-22.98万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "理想",
@@ -1851,13 +1593,7 @@
     "repairability": "M",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-768.html",
-    "msrp_guide": {
-     "low": 28.98,
-     "high": 32.98,
-     "text": "28.98-32.98万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "比亚迪",
@@ -1885,13 +1621,7 @@
     "repairability": "P",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-770.html",
-    "msrp_guide": {
-     "low": 52.99,
-     "high": 70.99,
-     "text": "52.99-70.99万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "荣威",
@@ -1947,13 +1677,7 @@
     "repairability": "A",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-774.html",
-    "msrp_guide": {
-     "low": 15.49,
-     "high": 18.49,
-     "text": "15.49-18.49万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "大众",
@@ -1967,13 +1691,7 @@
     "repairability": "G",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-775.html",
-    "msrp_guide": {
-     "low": 15.99,
-     "high": 21.19,
-     "text": "15.99-21.19万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "马自达",
@@ -2007,13 +1725,7 @@
     "repairability": "M",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-777.html",
-    "msrp_guide": {
-     "low": 16.98,
-     "high": 21.98,
-     "text": "16.98-21.98万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "别克",
@@ -2027,13 +1739,7 @@
     "repairability": "P",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-778.html",
-    "msrp_guide": {
-     "low": 22.99,
-     "high": 25.99,
-     "text": "22.99-25.99万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "丰田",
@@ -2095,13 +1801,7 @@
     "repairability": "M",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-782.html",
-    "msrp_guide": {
-     "low": 16.08,
-     "high": 26.29,
-     "text": "16.08-26.29万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "别克",
@@ -2149,13 +1849,7 @@
     "repairability": "M",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-795.html",
-    "msrp_guide": {
-     "low": 15.98,
-     "high": 17.58,
-     "text": "15.98-17.58万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "特斯拉",
@@ -2209,13 +1903,7 @@
     "repairability": "P",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-798.html",
-    "msrp_guide": {
-     "low": 13.79,
-     "high": 17.99,
-     "text": "13.79-17.99万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "奥迪",
@@ -2229,13 +1917,7 @@
     "repairability": "--",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-799.html",
-    "msrp_guide": {
-     "low": 30.98,
-     "high": 39.98,
-     "text": "30.98-39.98万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "奔驰",
@@ -2249,13 +1931,7 @@
     "repairability": "--",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-800.html",
-    "msrp_guide": {
-     "low": 25.13,
-     "high": 27.57,
-     "text": "25.13-27.57万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "领克",
@@ -2326,9 +2002,9 @@
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-805.html",
     "msrp_guide": {
-     "low": 18.58,
-     "high": 25.58,
-     "text": "18.58-25.58万",
+     "low": 36.28,
+     "high": 39.28,
+     "text": "36.28-39.28万",
      "source": "autohome",
      "fetched_at": "2026-08-30"
     }
@@ -2345,13 +2021,7 @@
     "repairability": "P",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-806.html",
-    "msrp_guide": {
-     "low": 31.8,
-     "high": 39.8,
-     "text": "31.80-39.80万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "丰田",
@@ -2365,13 +2035,7 @@
     "repairability": "P",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-807.html",
-    "msrp_guide": {
-     "low": 16.98,
-     "high": 23.08,
-     "text": "16.98-23.08万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "大众",
@@ -2385,13 +2049,7 @@
     "repairability": "A",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-808.html",
-    "msrp_guide": {
-     "low": 16.45,
-     "high": 30.98,
-     "text": "16.45-30.98万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "大众",
@@ -2405,13 +2063,7 @@
     "repairability": "P",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-809.html",
-    "msrp_guide": {
-     "low": 28.9,
-     "high": 35.99,
-     "text": "28.90-35.99万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "蔚来",
@@ -2445,13 +2097,7 @@
     "repairability": "M",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-811.html",
-    "msrp_guide": {
-     "low": 12.66,
-     "high": 14.96,
-     "text": "12.66-14.96万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "现代",
@@ -2513,13 +2159,7 @@
     "repairability": "P",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-815.html",
-    "msrp_guide": {
-     "low": 16.88,
-     "high": 22.58,
-     "text": "16.88-22.58万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "比亚迪",
@@ -2713,13 +2353,7 @@
     "repairability": "P",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-828.html",
-    "msrp_guide": {
-     "low": 17.88,
-     "high": 25.68,
-     "text": "17.88-25.68万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "吉利",
@@ -2747,13 +2381,7 @@
     "repairability": "M",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-830.html",
-    "msrp_guide": {
-     "low": 12.98,
-     "high": 14.88,
-     "text": "12.98-14.88万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "日产",
@@ -2767,13 +2395,7 @@
     "repairability": "M",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-831.html",
-    "msrp_guide": {
-     "low": 13.99,
-     "high": 23.98,
-     "text": "13.99-23.98万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "雪佛兰",
@@ -2829,13 +2451,7 @@
     "repairability": "A",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-835.html",
-    "msrp_guide": {
-     "low": 16.45,
-     "high": 30.98,
-     "text": "16.45-30.98万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "长安",
@@ -2849,13 +2465,7 @@
     "repairability": "M",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-836.html",
-    "msrp_guide": {
-     "low": 9.79,
-     "high": 11.99,
-     "text": "9.79-11.99万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "一汽奔腾",
@@ -2897,13 +2507,7 @@
     "repairability": "P",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-839.html",
-    "msrp_guide": {
-     "low": 43.08,
-     "high": 49.78,
-     "text": "43.08-49.78万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "吉普",
@@ -2931,13 +2535,7 @@
     "repairability": "P",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-841.html",
-    "msrp_guide": {
-     "low": 25.8,
-     "high": 33.8,
-     "text": "25.80-33.80万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "奥迪",
@@ -2951,13 +2549,7 @@
     "repairability": "--",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-842.html",
-    "msrp_guide": {
-     "low": 32.29,
-     "high": 55.89,
-     "text": "32.29-55.89万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "荣威",
@@ -2985,13 +2577,7 @@
     "repairability": "P",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-844.html",
-    "msrp_guide": {
-     "low": 11.88,
-     "high": 14.98,
-     "text": "11.88-14.98万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "别克",
@@ -3005,13 +2591,7 @@
     "repairability": "--",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-845.html",
-    "msrp_guide": {
-     "low": 22.99,
-     "high": 25.99,
-     "text": "22.99-25.99万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "大众",
@@ -3025,13 +2605,7 @@
     "repairability": "--",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-846.html",
-    "msrp_guide": {
-     "low": 18.68,
-     "high": 26.68,
-     "text": "18.68-26.68万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "大众",
@@ -3045,13 +2619,7 @@
     "repairability": "--",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-847.html",
-    "msrp_guide": {
-     "low": 17.49,
-     "high": 24.69,
-     "text": "17.49-24.69万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "丰田",
@@ -3065,13 +2633,7 @@
     "repairability": "--",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-848.html",
-    "msrp_guide": {
-     "low": 17.18,
-     "high": 25.98,
-     "text": "17.18-25.98万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "领克",
@@ -3133,13 +2695,7 @@
     "repairability": "--",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-852.html",
-    "msrp_guide": {
-     "low": 9.79,
-     "high": 17.79,
-     "text": "9.79-17.79万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "奔驰",
@@ -3153,13 +2709,7 @@
     "repairability": "--",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-853.html",
-    "msrp_guide": {
-     "low": 29.99,
-     "high": 34.56,
-     "text": "29.99-34.56万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "宝马",
@@ -3173,13 +2723,7 @@
     "repairability": "--",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-854.html",
-    "msrp_guide": {
-     "low": 25.8,
-     "high": 33.8,
-     "text": "25.80-33.80万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "雷诺",
@@ -3207,13 +2751,7 @@
     "repairability": "--",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-856.html",
-    "msrp_guide": {
-     "low": 17.98,
-     "high": 21.48,
-     "text": "17.98-21.48万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "奇瑞",
@@ -3227,13 +2765,7 @@
     "repairability": "P",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-857.html",
-    "msrp_guide": {
-     "low": 5.99,
-     "high": 6.99,
-     "text": "5.99-6.99万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "现代",
@@ -3289,13 +2821,7 @@
     "repairability": "P",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-861.html",
-    "msrp_guide": {
-     "low": 13.98,
-     "high": 15.78,
-     "text": "13.98-15.78万",
-     "source": "autohome",
-     "fetched_at": "2026-08-30"
-    }
+    "msrp_guide": null
    },
    {
     "brand": "斯柯达",
@@ -3366,9 +2892,9 @@
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-866.html",
     "msrp_guide": {
-     "low": 22.99,
+     "low": 34.99,
      "high": 36.99,
-     "text": "22.99-36.99万",
+     "text": "34.99-36.99万",
      "source": "autohome",
      "fetched_at": "2026-08-30"
     }
