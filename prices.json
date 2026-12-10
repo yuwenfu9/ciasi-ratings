@@ -531,27 +531,6 @@
   "price_low": null,
   "price_high": null
  },
- "问界M5": {
-  "series_id": 6388,
-  "brand": "AITO 问界",
-  "price_text": "22.98-24.98万",
-  "price_low": 22.98,
-  "price_high": 24.98
- },
- "问界M7": {
-  "series_id": 6643,
-  "brand": "AITO 问界",
-  "price_text": "27.98-38.98万",
-  "price_low": 27.98,
-  "price_high": 38.98
- },
- "问界M9": {
-  "series_id": 8003,
-  "brand": "AITO 问界",
-  "price_text": "47.98-65.98万",
-  "price_low": 47.98,
-  "price_high": 65.98
- },
  "AION S": {
   "series_id": 8469,
   "brand": "埃安",
@@ -642,41 +621,6 @@
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
- },
- "阿维塔06": {
-  "series_id": 8794,
-  "brand": "阿维塔科技",
-  "price_text": "20.99-27.99万",
-  "price_low": 20.99,
-  "price_high": 27.99
- },
- "阿维塔12": {
-  "series_id": 7126,
-  "brand": "阿维塔科技",
-  "price_text": "26.99-70.00万",
-  "price_low": 26.99,
-  "price_high": 70.0
- },
- "阿维塔07": {
-  "series_id": 7652,
-  "brand": "阿维塔科技",
-  "price_text": "21.99-28.99万",
-  "price_low": 21.99,
-  "price_high": 28.99
- },
- "阿维塔07L": {
-  "series_id": 8663,
-  "brand": "阿维塔科技",
-  "price_text": "22.99-27.99万",
-  "price_low": 22.99,
-  "price_high": 27.99
- },
- "阿维塔11": {
-  "series_id": 6354,
-  "brand": "阿维塔科技",
-  "price_text": "28.99-42.99万",
-  "price_low": 28.99,
-  "price_high": 42.99
  },
  "Vanquish": {
   "series_id": 7293,
@@ -769,6 +713,41 @@
   "price_low": null,
   "price_high": null
  },
+ "阿维塔06": {
+  "series_id": 8794,
+  "brand": "阿维塔科技",
+  "price_text": "20.99-27.99万",
+  "price_low": 20.99,
+  "price_high": 27.99
+ },
+ "阿维塔12": {
+  "series_id": 7126,
+  "brand": "阿维塔科技",
+  "price_text": "26.99-70.00万",
+  "price_low": 26.99,
+  "price_high": 70.0
+ },
+ "阿维塔07": {
+  "series_id": 7652,
+  "brand": "阿维塔科技",
+  "price_text": "21.99-28.99万",
+  "price_low": 21.99,
+  "price_high": 28.99
+ },
+ "阿维塔07L": {
+  "series_id": 8663,
+  "brand": "阿维塔科技",
+  "price_text": "22.99-27.99万",
+  "price_low": 22.99,
+  "price_high": 27.99
+ },
+ "阿维塔11": {
+  "series_id": 6354,
+  "brand": "阿维塔科技",
+  "price_text": "28.99-42.99万",
+  "price_low": 28.99,
+  "price_high": 42.99
+ },
  "Junior": {
   "series_id": 7541,
   "brand": "阿尔法·罗密欧",
@@ -786,6 +765,27 @@
  "Gloria": {
   "series_id": 1021,
   "brand": "阿尔法·罗密欧",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "爱驰U5": {
+  "series_id": 4769,
+  "brand": "爱驰汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "爱驰U6": {
+  "series_id": 5642,
+  "brand": "爱驰汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "爱驰U7": {
+  "series_id": 5221,
+  "brand": "爱驰汽车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
@@ -818,61 +818,26 @@
   "price_low": null,
   "price_high": null
  },
- "爱驰U5": {
-  "series_id": 4769,
-  "brand": "爱驰汽车",
+ "安凯快乐运": {
+  "series_id": 6808,
+  "brand": "安凯客车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "爱驰U6": {
-  "series_id": 5642,
-  "brand": "爱驰汽车",
+ "安凯Q5": {
+  "series_id": 6816,
+  "brand": "安凯客车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "爱驰U7": {
-  "series_id": 5221,
-  "brand": "爱驰汽车",
+ "宝斯通": {
+  "series_id": 2745,
+  "brand": "安凯客车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
- },
- "阿娜亚依维柯": {
-  "series_id": 7776,
-  "brand": "阿娜亚汽车",
-  "price_text": "82.80-188.00万",
-  "price_low": 82.8,
-  "price_high": 188.0
- },
- "挑战者系列": {
-  "series_id": 7254,
-  "brand": "阿莫迪罗",
-  "price_text": "360.00-375.00万",
-  "price_low": 360.0,
-  "price_high": 375.0
- },
- "征服者系列": {
-  "series_id": 7253,
-  "brand": "阿莫迪罗",
-  "price_text": "1088.00-1088.00万",
-  "price_low": 1088.0,
-  "price_high": 1088.0
- },
- "先锋官": {
-  "series_id": 7277,
-  "brand": "阿莫迪罗",
-  "price_text": "188.00-188.00万",
-  "price_low": 188.0,
-  "price_high": 188.0
- },
- "锐行者": {
-  "series_id": 7265,
-  "brand": "阿莫迪罗",
-  "price_text": "236.00-236.00万",
-  "price_low": 236.0,
-  "price_high": 236.0
  },
  "ABT A1": {
   "series_id": 5659,
@@ -1084,6 +1049,27 @@
   "price_low": null,
   "price_high": null
  },
+ "问界M5": {
+  "series_id": 6388,
+  "brand": "AITO 问界",
+  "price_text": "22.98-24.98万",
+  "price_low": 22.98,
+  "price_high": 24.98
+ },
+ "问界M7": {
+  "series_id": 6643,
+  "brand": "AITO 问界",
+  "price_text": "27.98-38.98万",
+  "price_low": 27.98,
+  "price_high": 38.98
+ },
+ "问界M9": {
+  "series_id": 8003,
+  "brand": "AITO 问界",
+  "price_text": "47.98-65.98万",
+  "price_low": 47.98,
+  "price_high": 65.98
+ },
  "Montage": {
   "series_id": 7052,
   "brand": "Alpha Motor",
@@ -1147,27 +1133,6 @@
   "price_low": 3.98,
   "price_high": 5.28
  },
- "安凯快乐运": {
-  "series_id": 6808,
-  "brand": "安凯客车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "安凯Q5": {
-  "series_id": 6816,
-  "brand": "安凯客车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "宝斯通": {
-  "series_id": 2745,
-  "brand": "安凯客车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
  "MUSE": {
   "series_id": 5256,
   "brand": "艾康尼克ICONIQ Motors",
@@ -1181,6 +1146,41 @@
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
+ },
+ "阿娜亚依维柯": {
+  "series_id": 7776,
+  "brand": "阿娜亚汽车",
+  "price_text": "82.80-188.00万",
+  "price_low": 82.8,
+  "price_high": 188.0
+ },
+ "挑战者系列": {
+  "series_id": 7254,
+  "brand": "阿莫迪罗",
+  "price_text": "360.00-375.00万",
+  "price_low": 360.0,
+  "price_high": 375.0
+ },
+ "征服者系列": {
+  "series_id": 7253,
+  "brand": "阿莫迪罗",
+  "price_text": "1088.00-1088.00万",
+  "price_low": 1088.0,
+  "price_high": 1088.0
+ },
+ "先锋官": {
+  "series_id": 7277,
+  "brand": "阿莫迪罗",
+  "price_text": "188.00-188.00万",
+  "price_low": 188.0,
+  "price_high": 188.0
+ },
+ "锐行者": {
+  "series_id": 7265,
+  "brand": "阿莫迪罗",
+  "price_text": "236.00-236.00万",
+  "price_low": 236.0,
+  "price_high": 236.0
  },
  "元UP": {
   "series_id": 7538,
@@ -1777,15 +1777,8 @@
   "price_low": 47.8,
   "price_high": 62.7
  },
- "奔驰E级": {
-  "series_id": 197,
-  "brand": "北京奔驰",
-  "price_text": "37.88-50.98万",
-  "price_low": 37.88,
-  "price_high": 50.98
- },
  "奔驰EQA": {
-  "series_id": 6149,
+  "series_id": 197,
   "brand": "北京奔驰",
   "price_text": "32.20-32.20万",
   "price_low": 32.2,
@@ -6453,62 +6446,6 @@
   "price_low": null,
   "price_high": null
  },
- "长安启源A06": {
-  "series_id": 7351,
-  "brand": "长安启源",
-  "price_text": "10.99-15.99万",
-  "price_low": 10.99,
-  "price_high": 15.99
- },
- "长安启源A07": {
-  "series_id": 7209,
-  "brand": "长安启源",
-  "price_text": "13.99-16.59万",
-  "price_low": 13.99,
-  "price_high": 16.59
- },
- "长安启源Q05": {
-  "series_id": 8241,
-  "brand": "长安启源",
-  "price_text": "7.99-11.49万",
-  "price_low": 7.99,
-  "price_high": 11.49
- },
- "长安启源Q07": {
-  "series_id": 8589,
-  "brand": "长安启源",
-  "price_text": "12.98-17.98万",
-  "price_low": 12.98,
-  "price_high": 17.98
- },
- "长安启源E07": {
-  "series_id": 7575,
-  "brand": "长安启源",
-  "price_text": "21.99-30.99万",
-  "price_low": 21.99,
-  "price_high": 30.99
- },
- "长安猎手 K70": {
-  "series_id": 8124,
-  "brand": "长安启源",
-  "price_text": "19.29-20.79万",
-  "price_low": 19.29,
-  "price_high": 20.79
- },
- "NEVO X": {
-  "series_id": 8882,
-  "brand": "长安启源",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "长安Lumin": {
-  "series_id": 6674,
-  "brand": "长安汽车",
-  "price_text": "3.79-6.59万",
-  "price_low": 3.79,
-  "price_high": 6.59
- },
  "风骏5": {
   "series_id": 2462,
   "brand": "长城汽车",
@@ -6726,163 +6663,240 @@
   "price_low": null,
   "price_high": null
  },
- "奔奔E-Star": {
-  "series_id": 7279,
-  "brand": "长安汽车",
-  "price_text": "7.99-7.99万",
+ "长安启源A06": {
+  "series_id": 7351,
+  "brand": "长安启源",
+  "price_text": "10.99-15.99万",
+  "price_low": 10.99,
+  "price_high": 15.99
+ },
+ "长安启源A07": {
+  "series_id": 7209,
+  "brand": "长安启源",
+  "price_text": "13.99-16.59万",
+  "price_low": 13.99,
+  "price_high": 16.59
+ },
+ "长安启源Q05": {
+  "series_id": 8241,
+  "brand": "长安启源",
+  "price_text": "7.99-11.49万",
   "price_low": 7.99,
-  "price_high": 7.99
+  "price_high": 11.49
  },
- "长安欧尚520": {
-  "series_id": 7895,
-  "brand": "长安汽车",
-  "price_text": "16.68-16.68万",
-  "price_low": 16.68,
-  "price_high": 16.68
+ "长安启源Q07": {
+  "series_id": 8589,
+  "brand": "长安启源",
+  "price_text": "12.98-17.98万",
+  "price_low": 12.98,
+  "price_high": 17.98
  },
- "长安欧尚530": {
-  "series_id": 8657,
-  "brand": "长安汽车",
-  "price_text": "9.78-13.28万",
-  "price_low": 9.78,
-  "price_high": 13.28
+ "长安启源E07": {
+  "series_id": 7575,
+  "brand": "长安启源",
+  "price_text": "21.99-30.99万",
+  "price_low": 21.99,
+  "price_high": 30.99
  },
- "长安欧尚启悦": {
-  "series_id": 6690,
-  "brand": "长安汽车",
+ "长安猎手 K70": {
+  "series_id": 8124,
+  "brand": "长安启源",
+  "price_text": "19.29-20.79万",
+  "price_low": 19.29,
+  "price_high": 20.79
+ },
+ "NEVO X": {
+  "series_id": 8882,
+  "brand": "长安启源",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "长安欧尚科尚6": {
-  "series_id": 5184,
+ "长安Lumin": {
+  "series_id": 6674,
   "brand": "长安汽车",
+  "price_text": "3.79-6.59万",
+  "price_low": 3.79,
+  "price_high": 6.59
+ },
+ "跨越王X7": {
+  "series_id": 7494,
+  "brand": "长安跨越",
+  "price_text": "5.88-7.48万",
+  "price_low": 5.88,
+  "price_high": 7.48
+ },
+ "跨越星V3": {
+  "series_id": 6489,
+  "brand": "长安跨越",
+  "price_text": "3.39-4.79万",
+  "price_low": 3.39,
+  "price_high": 4.79
+ },
+ "跨越星V5": {
+  "series_id": 6082,
+  "brand": "长安跨越",
+  "price_text": "4.88-6.48万",
+  "price_low": 4.88,
+  "price_high": 6.48
+ },
+ "跨越星V5 EV": {
+  "series_id": 6340,
+  "brand": "长安跨越",
+  "price_text": "6.78-9.80万",
+  "price_low": 6.78,
+  "price_high": 9.8
+ },
+ "跨越星V7": {
+  "series_id": 6599,
+  "brand": "长安跨越",
+  "price_text": "5.98-6.78万",
+  "price_low": 5.98,
+  "price_high": 6.78
+ },
+ "跨越星V7 EV": {
+  "series_id": 6868,
+  "brand": "长安跨越",
+  "price_text": "7.79-16.58万",
+  "price_low": 7.79,
+  "price_high": 16.58
+ },
+ "跨越星光 EV": {
+  "series_id": 8233,
+  "brand": "长安跨越",
+  "price_text": "9.99-17.48万",
+  "price_low": 9.99,
+  "price_high": 17.48
+ },
+ "跨越王X1": {
+  "series_id": 5433,
+  "brand": "长安跨越",
+  "price_text": "3.79-6.10万",
+  "price_low": 3.79,
+  "price_high": 6.1
+ },
+ "跨越王X1 EV": {
+  "series_id": 6277,
+  "brand": "长安跨越",
+  "price_text": "14.28-17.58万",
+  "price_low": 14.28,
+  "price_high": 17.58
+ },
+ "跨越王X3": {
+  "series_id": 5436,
+  "brand": "长安跨越",
+  "price_text": "5.08-6.48万",
+  "price_low": 5.08,
+  "price_high": 6.48
+ },
+ "跨越王X3 EV": {
+  "series_id": 7011,
+  "brand": "长安跨越",
+  "price_text": "17.98-19.58万",
+  "price_low": 17.98,
+  "price_high": 19.58
+ },
+ "跨越者D1": {
+  "series_id": 8029,
+  "brand": "长安跨越",
+  "price_text": "4.85-5.48万",
+  "price_low": 4.85,
+  "price_high": 5.48
+ },
+ "跨越者D3": {
+  "series_id": 8030,
+  "brand": "长安跨越",
+  "price_text": "5.15-6.48万",
+  "price_low": 5.15,
+  "price_high": 6.48
+ },
+ "跨越者D5": {
+  "series_id": 5444,
+  "brand": "长安跨越",
+  "price_text": "5.48-8.38万",
+  "price_low": 5.48,
+  "price_high": 8.38
+ },
+ "新豹T1": {
+  "series_id": 7155,
+  "brand": "长安跨越",
+  "price_text": "3.29-3.89万",
+  "price_low": 3.29,
+  "price_high": 3.89
+ },
+ "新豹T3 EV": {
+  "series_id": 5143,
+  "brand": "长安跨越",
+  "price_text": "8.20-18.78万",
+  "price_low": 8.2,
+  "price_high": 18.78
+ },
+ "新豹T5": {
+  "series_id": 6463,
+  "brand": "长安跨越",
+  "price_text": "4.78-5.68万",
+  "price_low": 4.78,
+  "price_high": 5.68
+ },
+ "星塔": {
+  "series_id": 8303,
+  "brand": "长安跨越",
+  "price_text": "5.28-7.68万",
+  "price_low": 5.28,
+  "price_high": 7.68
+ },
+ "星塔EV": {
+  "series_id": 8308,
+  "brand": "长安跨越",
+  "price_text": "16.58-19.28万",
+  "price_low": 16.58,
+  "price_high": 19.28
+ },
+ "跨越王X5": {
+  "series_id": 5443,
+  "brand": "长安跨越",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "奔奔mini-e": {
-  "series_id": 4480,
-  "brand": "长安汽车",
+ "长安V3": {
+  "series_id": 4181,
+  "brand": "长安跨越",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "尼欧Ⅱ": {
-  "series_id": 5002,
-  "brand": "长安汽车",
+ "长安V5": {
+  "series_id": 3311,
+  "brand": "长安跨越",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "欧尚E01": {
-  "series_id": 5247,
-  "brand": "长安汽车",
+ "跨越王": {
+  "series_id": 4319,
+  "brand": "长安跨越",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "欧力威": {
-  "series_id": 2954,
-  "brand": "长安汽车",
+ "新豹3": {
+  "series_id": 5437,
+  "brand": "长安跨越",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "欧力威EV": {
-  "series_id": 4499,
-  "brand": "长安汽车",
+ "新豹MINI": {
+  "series_id": 4182,
+  "brand": "长安跨越",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "OSHAN": {
-  "series_id": 4829,
-  "brand": "长安汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "长安欧尚科赛3": {
-  "series_id": 5281,
-  "brand": "长安汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "长安欧尚科赛5": {
-  "series_id": 5367,
-  "brand": "长安汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "长安欧尚X5": {
-  "series_id": 5748,
-  "brand": "长安汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "长安欧尚X7": {
-  "series_id": 6826,
-  "brand": "长安汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "长安欧尚X70A": {
-  "series_id": 5439,
-  "brand": "长安汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "长安欧尚Z6": {
-  "series_id": 6476,
-  "brand": "长安汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "长安欧尚CX70": {
-  "series_id": 6670,
-  "brand": "长安汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "长安欧尚科赛": {
-  "series_id": 4660,
-  "brand": "长安汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "长安欧尚A800": {
-  "series_id": 5886,
-  "brand": "长安汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "长安欧尚科尚": {
-  "series_id": 4886,
-  "brand": "长安汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "长安欧尚科尚EV": {
-  "series_id": 5739,
-  "brand": "长安汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "欧诺新能源": {
-  "series_id": 4919,
-  "brand": "长安汽车",
+ "跨越王F3": {
+  "series_id": 6348,
+  "brand": "长安跨越",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
@@ -7153,195 +7167,6 @@
   "price_low": null,
   "price_high": null
  },
- "跨越王X7": {
-  "series_id": 7494,
-  "brand": "长安跨越",
-  "price_text": "5.88-7.48万",
-  "price_low": 5.88,
-  "price_high": 7.48
- },
- "跨越星V3": {
-  "series_id": 6489,
-  "brand": "长安跨越",
-  "price_text": "3.39-4.79万",
-  "price_low": 3.39,
-  "price_high": 4.79
- },
- "跨越星V5": {
-  "series_id": 6082,
-  "brand": "长安跨越",
-  "price_text": "4.88-6.48万",
-  "price_low": 4.88,
-  "price_high": 6.48
- },
- "跨越星V5 EV": {
-  "series_id": 6340,
-  "brand": "长安跨越",
-  "price_text": "6.78-9.80万",
-  "price_low": 6.78,
-  "price_high": 9.8
- },
- "跨越星V7": {
-  "series_id": 6599,
-  "brand": "长安跨越",
-  "price_text": "5.98-6.78万",
-  "price_low": 5.98,
-  "price_high": 6.78
- },
- "跨越星V7 EV": {
-  "series_id": 6868,
-  "brand": "长安跨越",
-  "price_text": "7.79-16.58万",
-  "price_low": 7.79,
-  "price_high": 16.58
- },
- "跨越星光 EV": {
-  "series_id": 8233,
-  "brand": "长安跨越",
-  "price_text": "9.99-17.48万",
-  "price_low": 9.99,
-  "price_high": 17.48
- },
- "跨越王X1": {
-  "series_id": 5433,
-  "brand": "长安跨越",
-  "price_text": "3.79-6.10万",
-  "price_low": 3.79,
-  "price_high": 6.1
- },
- "跨越王X1 EV": {
-  "series_id": 6277,
-  "brand": "长安跨越",
-  "price_text": "14.28-17.58万",
-  "price_low": 14.28,
-  "price_high": 17.58
- },
- "跨越王X3": {
-  "series_id": 5436,
-  "brand": "长安跨越",
-  "price_text": "5.08-6.48万",
-  "price_low": 5.08,
-  "price_high": 6.48
- },
- "跨越王X3 EV": {
-  "series_id": 7011,
-  "brand": "长安跨越",
-  "price_text": "17.98-19.58万",
-  "price_low": 17.98,
-  "price_high": 19.58
- },
- "跨越者D1": {
-  "series_id": 8029,
-  "brand": "长安跨越",
-  "price_text": "4.85-5.48万",
-  "price_low": 4.85,
-  "price_high": 5.48
- },
- "跨越者D3": {
-  "series_id": 8030,
-  "brand": "长安跨越",
-  "price_text": "5.15-6.48万",
-  "price_low": 5.15,
-  "price_high": 6.48
- },
- "跨越者D5": {
-  "series_id": 5444,
-  "brand": "长安跨越",
-  "price_text": "5.48-8.38万",
-  "price_low": 5.48,
-  "price_high": 8.38
- },
- "新豹T1": {
-  "series_id": 7155,
-  "brand": "长安跨越",
-  "price_text": "3.29-3.89万",
-  "price_low": 3.29,
-  "price_high": 3.89
- },
- "新豹T3 EV": {
-  "series_id": 5143,
-  "brand": "长安跨越",
-  "price_text": "8.20-18.78万",
-  "price_low": 8.2,
-  "price_high": 18.78
- },
- "新豹T5": {
-  "series_id": 6463,
-  "brand": "长安跨越",
-  "price_text": "4.78-5.68万",
-  "price_low": 4.78,
-  "price_high": 5.68
- },
- "星塔": {
-  "series_id": 8303,
-  "brand": "长安跨越",
-  "price_text": "5.28-7.68万",
-  "price_low": 5.28,
-  "price_high": 7.68
- },
- "星塔EV": {
-  "series_id": 8308,
-  "brand": "长安跨越",
-  "price_text": "16.58-19.28万",
-  "price_low": 16.58,
-  "price_high": 19.28
- },
- "跨越王X5": {
-  "series_id": 5443,
-  "brand": "长安跨越",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "长安V3": {
-  "series_id": 4181,
-  "brand": "长安跨越",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "长安V5": {
-  "series_id": 3311,
-  "brand": "长安跨越",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "跨越王": {
-  "series_id": 4319,
-  "brand": "长安跨越",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "新豹3": {
-  "series_id": 5437,
-  "brand": "长安跨越",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "新豹MINI": {
-  "series_id": 4182,
-  "brand": "长安跨越",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "跨越王F3": {
-  "series_id": 6348,
-  "brand": "长安跨越",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "曹操60": {
-  "series_id": 7198,
-  "brand": "曹操汽车",
-  "price_text": "11.98-16.98万",
-  "price_low": 11.98,
-  "price_high": 16.98
- },
  "创维D10": {
   "series_id": 7533,
   "brand": "创维汽车",
@@ -7429,146 +7254,6 @@
  "天美汽车ET5": {
   "series_id": 5716,
   "brand": "创维汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "橙仕X7": {
-  "series_id": 7294,
-  "brand": "橙仕汽车",
-  "price_text": "6.58-10.08万",
-  "price_low": 6.58,
-  "price_high": 10.08
- },
- "橙仕01": {
-  "series_id": 6310,
-  "brand": "橙仕汽车",
-  "price_text": "3.98-7.20万",
-  "price_low": 3.98,
-  "price_high": 7.2
- },
- "橙仕X2": {
-  "series_id": 6646,
-  "brand": "橙仕汽车",
-  "price_text": "6.08-8.18万",
-  "price_low": 6.08,
-  "price_high": 8.18
- },
- "橙仕X5": {
-  "series_id": 7794,
-  "brand": "橙仕汽车",
-  "price_text": "5.48-6.58万",
-  "price_low": 5.48,
-  "price_high": 6.58
- },
- "橙仕X6": {
-  "series_id": 7875,
-  "brand": "橙仕汽车",
-  "price_text": "8.78-8.98万",
-  "price_low": 8.78,
-  "price_high": 8.98
- },
- "共创坦克300": {
-  "series_id": 7264,
-  "brand": "超境汽车",
-  "price_text": "33.80-33.80万",
-  "price_low": 33.8,
-  "price_high": 33.8
- },
- "车驰Vito": {
-  "series_id": 7419,
-  "brand": "车驰汽车",
-  "price_text": "75.80-78.00万",
-  "price_low": 75.8,
-  "price_high": 78.0
- },
- "车驰V系列": {
-  "series_id": 5177,
-  "brand": "车驰汽车",
-  "price_text": "92.80-118.00万",
-  "price_low": 92.8,
-  "price_high": 118.0
- },
- "车驰T系列": {
-  "series_id": 5328,
-  "brand": "车驰汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "车驰Daily": {
-  "series_id": 5326,
-  "brand": "车驰汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Canoo EV": {
-  "series_id": 5451,
-  "brand": "Canoo",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Seven": {
-  "series_id": 7321,
-  "brand": "Caterham",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Evada": {
-  "series_id": 2882,
-  "brand": "Conquest",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "AmbienC3": {
-  "series_id": 6384,
-  "brand": "Continental",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Missile": {
-  "series_id": 4706,
-  "brand": "Corbellati",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "e-Racer": {
-  "series_id": 7381,
-  "brand": "西雅特",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Terramar": {
-  "series_id": 4707,
-  "brand": "西雅特",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Tavascan": {
-  "series_id": 5132,
-  "brand": "西雅特",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Ibiza": {
-  "series_id": 4715,
-  "brand": "西雅特",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Hyper GT": {
-  "series_id": 5635,
-  "brand": "Czinger",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
@@ -7692,6 +7377,328 @@
   "price_low": null,
   "price_high": null
  },
+ "曹操60": {
+  "series_id": 7198,
+  "brand": "曹操汽车",
+  "price_text": "11.98-16.98万",
+  "price_low": 11.98,
+  "price_high": 16.98
+ },
+ "橙仕X7": {
+  "series_id": 7294,
+  "brand": "橙仕汽车",
+  "price_text": "6.58-10.08万",
+  "price_low": 6.58,
+  "price_high": 10.08
+ },
+ "橙仕01": {
+  "series_id": 6310,
+  "brand": "橙仕汽车",
+  "price_text": "3.98-7.20万",
+  "price_low": 3.98,
+  "price_high": 7.2
+ },
+ "橙仕X2": {
+  "series_id": 6646,
+  "brand": "橙仕汽车",
+  "price_text": "6.08-8.18万",
+  "price_low": 6.08,
+  "price_high": 8.18
+ },
+ "橙仕X5": {
+  "series_id": 7794,
+  "brand": "橙仕汽车",
+  "price_text": "5.48-6.58万",
+  "price_low": 5.48,
+  "price_high": 6.58
+ },
+ "橙仕X6": {
+  "series_id": 7875,
+  "brand": "橙仕汽车",
+  "price_text": "8.78-8.98万",
+  "price_low": 8.78,
+  "price_high": 8.98
+ },
+ "奔奔E-Star": {
+  "series_id": 7279,
+  "brand": "长安汽车",
+  "price_text": "7.99-7.99万",
+  "price_low": 7.99,
+  "price_high": 7.99
+ },
+ "长安欧尚520": {
+  "series_id": 7895,
+  "brand": "长安汽车",
+  "price_text": "16.68-16.68万",
+  "price_low": 16.68,
+  "price_high": 16.68
+ },
+ "长安欧尚530": {
+  "series_id": 8657,
+  "brand": "长安汽车",
+  "price_text": "9.78-13.28万",
+  "price_low": 9.78,
+  "price_high": 13.28
+ },
+ "长安欧尚启悦": {
+  "series_id": 6690,
+  "brand": "长安汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "长安欧尚科尚6": {
+  "series_id": 5184,
+  "brand": "长安汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "奔奔mini-e": {
+  "series_id": 4480,
+  "brand": "长安汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "尼欧Ⅱ": {
+  "series_id": 5002,
+  "brand": "长安汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "欧尚E01": {
+  "series_id": 5247,
+  "brand": "长安汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "欧力威": {
+  "series_id": 2954,
+  "brand": "长安汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "欧力威EV": {
+  "series_id": 4499,
+  "brand": "长安汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "OSHAN": {
+  "series_id": 4829,
+  "brand": "长安汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "长安欧尚科赛3": {
+  "series_id": 5281,
+  "brand": "长安汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "长安欧尚科赛5": {
+  "series_id": 5367,
+  "brand": "长安汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "长安欧尚X5": {
+  "series_id": 5748,
+  "brand": "长安汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "长安欧尚X7": {
+  "series_id": 6826,
+  "brand": "长安汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "长安欧尚X70A": {
+  "series_id": 5439,
+  "brand": "长安汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "长安欧尚Z6": {
+  "series_id": 6476,
+  "brand": "长安汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "长安欧尚CX70": {
+  "series_id": 6670,
+  "brand": "长安汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "长安欧尚科赛": {
+  "series_id": 4660,
+  "brand": "长安汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "长安欧尚A800": {
+  "series_id": 5886,
+  "brand": "长安汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "长安欧尚科尚": {
+  "series_id": 4886,
+  "brand": "长安汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "长安欧尚科尚EV": {
+  "series_id": 5739,
+  "brand": "长安汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "欧诺新能源": {
+  "series_id": 4919,
+  "brand": "长安汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "共创坦克300": {
+  "series_id": 7264,
+  "brand": "超境汽车",
+  "price_text": "33.80-33.80万",
+  "price_low": 33.8,
+  "price_high": 33.8
+ },
+ "车驰Vito": {
+  "series_id": 7419,
+  "brand": "车驰汽车",
+  "price_text": "75.80-78.00万",
+  "price_low": 75.8,
+  "price_high": 78.0
+ },
+ "车驰V系列": {
+  "series_id": 5177,
+  "brand": "车驰汽车",
+  "price_text": "92.80-118.00万",
+  "price_low": 92.8,
+  "price_high": 118.0
+ },
+ "车驰T系列": {
+  "series_id": 5328,
+  "brand": "车驰汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "车驰Daily": {
+  "series_id": 5326,
+  "brand": "车驰汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "拾光福祉车": {
+  "series_id": 8650,
+  "brand": "驰远汽车",
+  "price_text": "19.88-21.88万",
+  "price_low": 19.88,
+  "price_high": 21.88
+ },
+ "拾光大拿V1L": {
+  "series_id": 8678,
+  "brand": "驰远汽车",
+  "price_text": "14.98-18.98万",
+  "price_low": 14.98,
+  "price_high": 18.98
+ },
+ "Canoo EV": {
+  "series_id": 5451,
+  "brand": "Canoo",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Seven": {
+  "series_id": 7321,
+  "brand": "Caterham",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Evada": {
+  "series_id": 2882,
+  "brand": "Conquest",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "AmbienC3": {
+  "series_id": 6384,
+  "brand": "Continental",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Missile": {
+  "series_id": 4706,
+  "brand": "Corbellati",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "e-Racer": {
+  "series_id": 7381,
+  "brand": "西雅特",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Terramar": {
+  "series_id": 4707,
+  "brand": "西雅特",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Tavascan": {
+  "series_id": 5132,
+  "brand": "西雅特",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Ibiza": {
+  "series_id": 4715,
+  "brand": "西雅特",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Hyper GT": {
+  "series_id": 5635,
+  "brand": "Czinger",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
  "昶洧TP-01": {
   "series_id": 4549,
   "brand": "昶洧",
@@ -7726,20 +7733,6 @@
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
- },
- "拾光福祉车": {
-  "series_id": 8650,
-  "brand": "驰远汽车",
-  "price_text": "19.88-21.88万",
-  "price_low": 19.88,
-  "price_high": 21.88
- },
- "拾光大拿V1L": {
-  "series_id": 8678,
-  "brand": "驰远汽车",
-  "price_text": "14.98-18.98万",
-  "price_low": 14.98,
-  "price_high": 18.98
  },
  "与众07": {
   "series_id": 8429,
@@ -8427,8 +8420,15 @@
   "price_low": 12.99,
   "price_high": 15.89
  },
- "高尔夫GTI": {
+ "速腾": {
   "series_id": 442,
+  "brand": "一汽-大众",
+  "price_text": "9.38-16.49万",
+  "price_low": 9.38,
+  "price_high": 16.49
+ },
+ "高尔夫GTI": {
+  "series_id": 7829,
   "brand": "一汽-大众",
   "price_text": "21.19-21.19万",
   "price_low": 21.19,
@@ -12816,8 +12816,15 @@
   "price_low": 10.69,
   "price_high": 15.59
  },
- "风景T7": {
+ "祥菱U9": {
   "series_id": 8848,
+  "brand": "福田汽车",
+  "price_text": "11.19-14.79万",
+  "price_low": 11.19,
+  "price_high": 14.79
+ },
+ "风景T7": {
+  "series_id": 8229,
   "brand": "福田汽车",
   "price_text": "8.86-10.23万",
   "price_low": 8.86,
@@ -15490,55 +15497,6 @@
   "price_low": null,
   "price_high": null
  },
- "海锋": {
-  "series_id": 570,
-  "brand": "华普汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "海尚": {
-  "series_id": 461,
-  "brand": "华普汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "海炫": {
-  "series_id": 507,
-  "brand": "华普汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "海迅": {
-  "series_id": 194,
-  "brand": "华普汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "海域": {
-  "series_id": 460,
-  "brand": "华普汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "海悦": {
-  "series_id": 856,
-  "brand": "华普汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "华普海景": {
-  "series_id": 862,
-  "brand": "华普汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
  "路宝": {
   "series_id": 67,
   "brand": "哈飞汽车",
@@ -15735,6 +15693,314 @@
   "price_low": null,
   "price_high": null
  },
+ "赫菲特途睿欧": {
+  "series_id": 8240,
+  "brand": "赫菲特汽车",
+  "price_text": "36.80-36.80万",
+  "price_low": 36.8,
+  "price_high": 36.8
+ },
+ "赫菲特高顶赛那": {
+  "series_id": 8238,
+  "brand": "赫菲特汽车",
+  "price_text": "49.80-54.80万",
+  "price_low": 49.8,
+  "price_high": 54.8
+ },
+ "赫菲特大拿": {
+  "series_id": 8276,
+  "brand": "赫菲特汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "赫菲特先锋官": {
+  "series_id": 8726,
+  "brand": "赫菲特汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "华东牌商务车": {
+  "series_id": 7906,
+  "brand": "华东汽车",
+  "price_text": "46.80-46.80万",
+  "price_low": 46.8,
+  "price_high": 46.8
+ },
+ "华东A款": {
+  "series_id": 8785,
+  "brand": "华东汽车",
+  "price_text": "25.80-25.80万",
+  "price_low": 25.8,
+  "price_high": 25.8
+ },
+ "华东B款": {
+  "series_id": 8786,
+  "brand": "华东汽车",
+  "price_text": "35.80-35.80万",
+  "price_low": 35.8,
+  "price_high": 35.8
+ },
+ "华东C款": {
+  "series_id": 8787,
+  "brand": "华东汽车",
+  "price_text": "45.80-45.80万",
+  "price_low": 45.8,
+  "price_high": 45.8
+ },
+ "海锋": {
+  "series_id": 570,
+  "brand": "华普汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "海尚": {
+  "series_id": 461,
+  "brand": "华普汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "海炫": {
+  "series_id": 507,
+  "brand": "华普汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "海迅": {
+  "series_id": 194,
+  "brand": "华普汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "海域": {
+  "series_id": 460,
+  "brand": "华普汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "海悦": {
+  "series_id": 856,
+  "brand": "华普汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "华普海景": {
+  "series_id": 862,
+  "brand": "华普汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "华颂7": {
+  "series_id": 3607,
+  "brand": "华晨华颂",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "宏运高顶格瑞维亚": {
+  "series_id": 8665,
+  "brand": "宏运汽车",
+  "price_text": "46.80-46.80万",
+  "price_low": 46.8,
+  "price_high": 46.8
+ },
+ "恒驰2": {
+  "series_id": 5849,
+  "brand": "恒驰汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "恒驰7": {
+  "series_id": 6040,
+  "brand": "恒驰汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "恒驰8": {
+  "series_id": 6041,
+  "brand": "恒驰汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "恒驰1": {
+  "series_id": 5848,
+  "brand": "恒驰汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "恒驰6": {
+  "series_id": 5853,
+  "brand": "恒驰汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "恒驰9": {
+  "series_id": 6042,
+  "brand": "恒驰汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "恒驰3": {
+  "series_id": 5850,
+  "brand": "恒驰汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "恒驰4": {
+  "series_id": 5851,
+  "brand": "恒驰汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "恒驰5": {
+  "series_id": 5852,
+  "brand": "恒驰汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "幸福e+": {
+  "series_id": 4416,
+  "brand": "汉腾汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "汉腾RED 01": {
+  "series_id": 5268,
+  "brand": "汉腾汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "汉腾X5": {
+  "series_id": 4226,
+  "brand": "汉腾汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "汉腾X5新能源": {
+  "series_id": 4419,
+  "brand": "汉腾汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "汉腾X7": {
+  "series_id": 4130,
+  "brand": "汉腾汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "汉腾X7新能源": {
+  "series_id": 4613,
+  "brand": "汉腾汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "汉腾X8": {
+  "series_id": 5134,
+  "brand": "汉腾汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "汉腾V7": {
+  "series_id": 4825,
+  "brand": "汉腾汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "海格H6C": {
+  "series_id": 3636,
+  "brand": "苏州金龙",
+  "price_text": "18.98-21.08万",
+  "price_low": 18.98,
+  "price_high": 21.08
+ },
+ "海格H4E": {
+  "series_id": 4131,
+  "brand": "苏州金龙",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "海格H5C": {
+  "series_id": 2572,
+  "brand": "苏州金龙",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "海格H5V": {
+  "series_id": 3243,
+  "brand": "苏州金龙",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "海格H6V": {
+  "series_id": 3638,
+  "brand": "苏州金龙",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "海格H7V": {
+  "series_id": 3235,
+  "brand": "苏州金龙",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "龙威": {
+  "series_id": 3149,
+  "brand": "苏州金龙",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "御骏": {
+  "series_id": 2673,
+  "brand": "苏州金龙",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "闪闪X2": {
+  "series_id": 4877,
+  "brand": "红星汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "多拉小货": {
+  "series_id": 8655,
+  "brand": "五菱新能源",
+  "price_text": "14.80-16.80万",
+  "price_low": 14.8,
+  "price_high": 16.8
+ },
  "华凯新能源": {
   "series_id": 6920,
   "brand": "明君汽车",
@@ -15752,6 +16018,20 @@
  "华凯皮卡": {
   "series_id": 6942,
   "brand": "明君汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "华晨新日i03": {
+  "series_id": 5990,
+  "brand": "华晨新日",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "华晨新日i03A": {
+  "series_id": 6278,
+  "brand": "华晨新日",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
@@ -15847,6 +16127,146 @@
   "price_low": null,
   "price_high": null
  },
+ "欢腾H1": {
+  "series_id": 3208,
+  "brand": "恒天汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "恒天L4600": {
+  "series_id": 4946,
+  "brand": "恒天汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "恒好EV1": {
+  "series_id": 5007,
+  "brand": "恒天汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "恒好EV7": {
+  "series_id": 5006,
+  "brand": "恒天汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "途腾T1": {
+  "series_id": 2754,
+  "brand": "恒天汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "途腾T2": {
+  "series_id": 2755,
+  "brand": "恒天汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "途腾T3": {
+  "series_id": 2973,
+  "brand": "恒天汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "恒润H23": {
+  "series_id": 6973,
+  "brand": "恒润汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "恒润HRS1": {
+  "series_id": 6241,
+  "brand": "恒润汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "悍马HX": {
+  "series_id": 857,
+  "brand": "悍马",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "悍马H3": {
+  "series_id": 379,
+  "brand": "悍马",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "悍马H1": {
+  "series_id": 895,
+  "brand": "悍马",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "悍马H2": {
+  "series_id": 38,
+  "brand": "悍马",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Venom F5": {
+  "series_id": 7498,
+  "brand": "Hennessey",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Goliath": {
+  "series_id": 5643,
+  "brand": "Hennessey",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Maximus": {
+  "series_id": 6193,
+  "brand": "Hennessey",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Venom": {
+  "series_id": 3148,
+  "brand": "Hennessey",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Venom GT": {
+  "series_id": 6192,
+  "brand": "Hennessey",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Carmen": {
+  "series_id": 5110,
+  "brand": "Hispano Suiza",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Machina": {
+  "series_id": 6989,
+  "brand": "Hopium",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
  "华泰EV160B": {
   "series_id": 4318,
   "brand": "华泰新能源",
@@ -15931,258 +16351,6 @@
   "price_low": null,
   "price_high": null
  },
- "宏运高顶格瑞维亚": {
-  "series_id": 8665,
-  "brand": "宏运汽车",
-  "price_text": "46.80-46.80万",
-  "price_low": 46.8,
-  "price_high": 46.8
- },
- "宏远EM60": {
-  "series_id": 6001,
-  "brand": "宏远汽车",
-  "price_text": "13.58-13.58万",
-  "price_low": 13.58,
-  "price_high": 13.58
- },
- "恒信致远V级": {
-  "series_id": 7436,
-  "brand": "长久汽车",
-  "price_text": "96.80-118.80万",
-  "price_low": 96.8,
-  "price_high": 118.8
- },
- "恒信致远威霆": {
-  "series_id": 7999,
-  "brand": "长久汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "悍马HX": {
-  "series_id": 857,
-  "brand": "悍马",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "悍马H3": {
-  "series_id": 379,
-  "brand": "悍马",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "悍马H1": {
-  "series_id": 895,
-  "brand": "悍马",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "悍马H2": {
-  "series_id": 38,
-  "brand": "悍马",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "幸福e+": {
-  "series_id": 4416,
-  "brand": "汉腾汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "汉腾RED 01": {
-  "series_id": 5268,
-  "brand": "汉腾汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "汉腾X5": {
-  "series_id": 4226,
-  "brand": "汉腾汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "汉腾X5新能源": {
-  "series_id": 4419,
-  "brand": "汉腾汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "汉腾X7": {
-  "series_id": 4130,
-  "brand": "汉腾汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "汉腾X7新能源": {
-  "series_id": 4613,
-  "brand": "汉腾汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "汉腾X8": {
-  "series_id": 5134,
-  "brand": "汉腾汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "汉腾V7": {
-  "series_id": 4825,
-  "brand": "汉腾汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "汉龙SAGA": {
-  "series_id": 5870,
-  "brand": "汉龙汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "旷世": {
-  "series_id": 5406,
-  "brand": "汉龙汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "赫菲特途睿欧": {
-  "series_id": 8240,
-  "brand": "赫菲特汽车",
-  "price_text": "36.80-36.80万",
-  "price_low": 36.8,
-  "price_high": 36.8
- },
- "赫菲特高顶赛那": {
-  "series_id": 8238,
-  "brand": "赫菲特汽车",
-  "price_text": "49.80-54.80万",
-  "price_low": 49.8,
-  "price_high": 54.8
- },
- "赫菲特大拿": {
-  "series_id": 8276,
-  "brand": "赫菲特汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "赫菲特先锋官": {
-  "series_id": 8726,
-  "brand": "赫菲特汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Venom F5": {
-  "series_id": 7498,
-  "brand": "Hennessey",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Goliath": {
-  "series_id": 5643,
-  "brand": "Hennessey",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Maximus": {
-  "series_id": 6193,
-  "brand": "Hennessey",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Venom": {
-  "series_id": 3148,
-  "brand": "Hennessey",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Venom GT": {
-  "series_id": 6192,
-  "brand": "Hennessey",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Carmen": {
-  "series_id": 5110,
-  "brand": "Hispano Suiza",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Machina": {
-  "series_id": 6989,
-  "brand": "Hopium",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "华东牌商务车": {
-  "series_id": 7906,
-  "brand": "华东汽车",
-  "price_text": "46.80-46.80万",
-  "price_low": 46.8,
-  "price_high": 46.8
- },
- "华东A款": {
-  "series_id": 8785,
-  "brand": "华东汽车",
-  "price_text": "25.80-25.80万",
-  "price_low": 25.8,
-  "price_high": 25.8
- },
- "华东B款": {
-  "series_id": 8786,
-  "brand": "华东汽车",
-  "price_text": "35.80-35.80万",
-  "price_low": 35.8,
-  "price_high": 35.8
- },
- "华东C款": {
-  "series_id": 8787,
-  "brand": "华东汽车",
-  "price_text": "45.80-45.80万",
-  "price_low": 45.8,
-  "price_high": 45.8
- },
- "华晨新日i03": {
-  "series_id": 5990,
-  "brand": "华晨新日",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "华晨新日i03A": {
-  "series_id": 6278,
-  "brand": "华晨新日",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "华颂7": {
-  "series_id": 3607,
-  "brand": "华晨华颂",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
  "合创Ar18": {
   "series_id": 5968,
   "brand": "合创汽车",
@@ -16218,128 +16386,23 @@
   "price_low": null,
   "price_high": null
  },
- "欢腾H1": {
-  "series_id": 3208,
-  "brand": "恒天汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
+ "宏远EM60": {
+  "series_id": 6001,
+  "brand": "宏远汽车",
+  "price_text": "13.58-13.58万",
+  "price_low": 13.58,
+  "price_high": 13.58
  },
- "恒天L4600": {
-  "series_id": 4946,
-  "brand": "恒天汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
+ "恒信致远V级": {
+  "series_id": 7436,
+  "brand": "长久汽车",
+  "price_text": "96.80-118.80万",
+  "price_low": 96.8,
+  "price_high": 118.8
  },
- "恒好EV1": {
-  "series_id": 5007,
-  "brand": "恒天汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "恒好EV7": {
-  "series_id": 5006,
-  "brand": "恒天汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "途腾T1": {
-  "series_id": 2754,
-  "brand": "恒天汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "途腾T2": {
-  "series_id": 2755,
-  "brand": "恒天汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "途腾T3": {
-  "series_id": 2973,
-  "brand": "恒天汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "恒润H23": {
-  "series_id": 6973,
-  "brand": "恒润汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "恒润HRS1": {
-  "series_id": 6241,
-  "brand": "恒润汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "恒驰2": {
-  "series_id": 5849,
-  "brand": "恒驰汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "恒驰7": {
-  "series_id": 6040,
-  "brand": "恒驰汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "恒驰8": {
-  "series_id": 6041,
-  "brand": "恒驰汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "恒驰1": {
-  "series_id": 5848,
-  "brand": "恒驰汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "恒驰6": {
-  "series_id": 5853,
-  "brand": "恒驰汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "恒驰9": {
-  "series_id": 6042,
-  "brand": "恒驰汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "恒驰3": {
-  "series_id": 5850,
-  "brand": "恒驰汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "恒驰4": {
-  "series_id": 5851,
-  "brand": "恒驰汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "恒驰5": {
-  "series_id": 5852,
-  "brand": "恒驰汽车",
+ "恒信致远威霆": {
+  "series_id": 7999,
+  "brand": "长久汽车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
@@ -16358,75 +16421,19 @@
   "price_low": null,
   "price_high": null
  },
- "海格H6C": {
-  "series_id": 3636,
-  "brand": "苏州金龙",
-  "price_text": "18.98-21.08万",
-  "price_low": 18.98,
-  "price_high": 21.08
- },
- "海格H4E": {
-  "series_id": 4131,
-  "brand": "苏州金龙",
+ "汉龙SAGA": {
+  "series_id": 5870,
+  "brand": "汉龙汽车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "海格H5C": {
-  "series_id": 2572,
-  "brand": "苏州金龙",
+ "旷世": {
+  "series_id": 5406,
+  "brand": "汉龙汽车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
- },
- "海格H5V": {
-  "series_id": 3243,
-  "brand": "苏州金龙",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "海格H6V": {
-  "series_id": 3638,
-  "brand": "苏州金龙",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "海格H7V": {
-  "series_id": 3235,
-  "brand": "苏州金龙",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "龙威": {
-  "series_id": 3149,
-  "brand": "苏州金龙",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "御骏": {
-  "series_id": 2673,
-  "brand": "苏州金龙",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "闪闪X2": {
-  "series_id": 4877,
-  "brand": "红星汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "多拉小货": {
-  "series_id": 8655,
-  "brand": "五菱新能源",
-  "price_text": "14.80-16.80万",
-  "price_low": 14.8,
-  "price_high": 16.8
  },
  "iCAR V27": {
   "series_id": 7473,
@@ -17180,8 +17187,8 @@
  "极氪009": {
   "series_id": 6846,
   "brand": "极氪",
-  "price_text": "43.90-89.90万",
-  "price_low": 43.9,
+  "price_text": "43.98-89.90万",
+  "price_low": 43.98,
   "price_high": 89.9
  },
  "M-Vision": {
@@ -17569,22 +17576,8 @@
   "price_low": 13.99,
   "price_high": 23.99
  },
- "捷途旅行者7": {
-  "series_id": 8840,
-  "brand": "奇瑞汽车",
-  "price_text": "13.99-17.99万",
-  "price_low": 13.99,
-  "price_high": 17.99
- },
- "捷途自由者": {
-  "series_id": 8839,
-  "brand": "奇瑞汽车",
-  "price_text": "11.39-15.99万",
-  "price_low": 11.39,
-  "price_high": 15.99
- },
  "捷途X70": {
-  "series_id": 8843,
+  "series_id": 8840,
   "brand": "奇瑞汽车",
   "price_text": "9.99-14.99万",
   "price_low": 9.99,
@@ -21363,405 +21356,6 @@
   "price_low": null,
   "price_high": null
  },
- "零跑C10": {
-  "series_id": 7382,
-  "brand": "零跑汽车",
-  "price_text": "12.28-14.28万",
-  "price_low": 12.28,
-  "price_high": 14.28
- },
- "零跑T03": {
-  "series_id": 8433,
-  "brand": "零跑汽车",
-  "price_text": "5.99-6.99万",
-  "price_low": 5.99,
-  "price_high": 6.99
- },
- "零跑A05": {
-  "series_id": 8569,
-  "brand": "零跑汽车",
-  "price_text": "6.39-9.09万",
-  "price_low": 6.39,
-  "price_high": 9.09
- },
- "零跑B01": {
-  "series_id": 8006,
-  "brand": "零跑汽车",
-  "price_text": "9.58-14.97万",
-  "price_low": 9.58,
-  "price_high": 14.97
- },
- "零跑B10": {
-  "series_id": 8278,
-  "brand": "零跑汽车",
-  "price_text": "9.98-14.98万",
-  "price_low": 9.98,
-  "price_high": 14.98
- },
- "零跑C11": {
-  "series_id": 5205,
-  "brand": "零跑汽车",
-  "price_text": "14.38-15.98万",
-  "price_low": 14.38,
-  "price_high": 15.98
- },
- "零跑C16": {
-  "series_id": 7674,
-  "brand": "零跑汽车",
-  "price_text": "14.58-16.98万",
-  "price_low": 14.58,
-  "price_high": 16.98
- },
- "零跑D19": {
-  "series_id": 8273,
-  "brand": "零跑汽车",
-  "price_text": "21.98-26.98万",
-  "price_low": 21.98,
-  "price_high": 26.98
- },
- "零跑D99": {
-  "series_id": 8298,
-  "brand": "零跑汽车",
-  "price_text": "24.98-33.98万",
-  "price_low": 24.98,
-  "price_high": 33.98
- },
- "零跑S01": {
-  "series_id": 4677,
-  "brand": "零跑汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "零跑C01": {
-  "series_id": 6161,
-  "brand": "零跑汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "冒险家": {
-  "series_id": 8830,
-  "brand": "长安林肯",
-  "price_text": "23.58-34.58万",
-  "price_low": 23.58,
-  "price_high": 34.58
- },
- "飞行家": {
-  "series_id": 5757,
-  "brand": "长安林肯",
-  "price_text": "50.98-70.08万",
-  "price_low": 50.98,
-  "price_high": 70.08
- },
- "冒险家新能源": {
-  "series_id": 5386,
-  "brand": "长安林肯",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "领航员": {
-  "series_id": 95,
-  "brand": "林肯",
-  "price_text": "125.80-145.80万",
-  "price_low": 125.8,
-  "price_high": 145.8
- },
- "冒险家(海外)": {
-  "series_id": 6165,
-  "brand": "林肯",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "航海家(进口)": {
-  "series_id": 5530,
-  "brand": "林肯",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "飞行家(进口)": {
-  "series_id": 4749,
-  "brand": "林肯",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "林肯Star": {
-  "series_id": 6725,
-  "brand": "林肯",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "林肯C": {
-  "series_id": 870,
-  "brand": "林肯",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "林肯MKZ": {
-  "series_id": 793,
-  "brand": "林肯",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "林肯LS": {
-  "series_id": 8172,
-  "brand": "林肯",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "林肯MKS": {
-  "series_id": 869,
-  "brand": "林肯",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "林肯大陆": {
-  "series_id": 3731,
-  "brand": "林肯",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Model K": {
-  "series_id": 5729,
-  "brand": "林肯",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Model L": {
-  "series_id": 4014,
-  "brand": "林肯",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "城市": {
-  "series_id": 103,
-  "brand": "林肯",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "林肯MKC": {
-  "series_id": 2991,
-  "brand": "林肯",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "林肯MKX": {
-  "series_id": 758,
-  "brand": "林肯",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "林肯MKT": {
-  "series_id": 5045,
-  "brand": "林肯",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "领航员壹号": {
-  "series_id": 6902,
-  "brand": "林肯",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "领克07GT": {
-  "series_id": 8861,
-  "brand": "领克",
-  "price_text": "15.78-17.78万",
-  "price_low": 15.78,
-  "price_high": 17.78
- },
- "领克10": {
-  "series_id": 8176,
-  "brand": "领克",
-  "price_text": "17.58-24.99万",
-  "price_low": 17.58,
-  "price_high": 24.99
- },
- "领克06": {
-  "series_id": 5555,
-  "brand": "领克",
-  "price_text": "11.76-12.96万",
-  "price_low": 11.76,
-  "price_high": 12.96
- },
- "领克01": {
-  "series_id": 4221,
-  "brand": "领克",
-  "price_text": "14.98-18.18万",
-  "price_low": 14.98,
-  "price_high": 18.18
- },
- "领克20": {
-  "series_id": 7812,
-  "brand": "领克",
-  "price_text": "12.38-16.38万",
-  "price_low": 12.38,
-  "price_high": 16.38
- },
- "领克09": {
-  "series_id": 7243,
-  "brand": "领克",
-  "price_text": "23.88-26.58万",
-  "price_low": 23.88,
-  "price_high": 26.58
- },
- "领克900": {
-  "series_id": 6334,
-  "brand": "领克",
-  "price_text": "29.98-41.69万",
-  "price_low": 29.98,
-  "price_high": 41.69
- },
- "领克GT": {
-  "series_id": 5557,
-  "brand": "领克",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "领克03新能源": {
-  "series_id": 6070,
-  "brand": "领克",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "LYNK概念车": {
-  "series_id": 4225,
-  "brand": "领克",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "领克Z10": {
-  "series_id": 5845,
-  "brand": "领克",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "01概念车": {
-  "series_id": 4224,
-  "brand": "领克",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "领克02": {
-  "series_id": 4840,
-  "brand": "领克",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "领克02新能源": {
-  "series_id": 5014,
-  "brand": "领克",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "领克05": {
-  "series_id": 5194,
-  "brand": "领克",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "领克Z20": {
-  "series_id": 6135,
-  "brand": "领克",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "理想i6": {
-  "series_id": 8183,
-  "brand": "理想汽车",
-  "price_text": "24.98-26.98万",
-  "price_low": 24.98,
-  "price_high": 26.98
- },
- "理想i8": {
-  "series_id": 7727,
-  "brand": "理想汽车",
-  "price_text": "30.98-33.98万",
-  "price_low": 30.98,
-  "price_high": 33.98
- },
- "理想L6": {
-  "series_id": 6950,
-  "brand": "理想汽车",
-  "price_text": "24.98-24.98万",
-  "price_low": 24.98,
-  "price_high": 24.98
- },
- "理想L8": {
-  "series_id": 6910,
-  "brand": "理想汽车",
-  "price_text": "36.98-42.98万",
-  "price_low": 36.98,
-  "price_high": 42.98
- },
- "理想i9": {
-  "series_id": 8727,
-  "brand": "理想汽车",
-  "price_text": "36.98-36.98万",
-  "price_low": 36.98,
-  "price_high": 36.98
- },
- "理想L9": {
-  "series_id": 6576,
-  "brand": "理想汽车",
-  "price_text": "45.98-50.98万",
-  "price_low": 45.98,
-  "price_high": 50.98
- },
- "理想MEGA": {
-  "series_id": 6939,
-  "brand": "理想汽车",
-  "price_text": "50.98-50.98万",
-  "price_low": 50.98,
-  "price_high": 50.98
- },
- "理想轿车": {
-  "series_id": 8195,
-  "brand": "理想汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "理想L7": {
-  "series_id": 6949,
-  "brand": "理想汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "理想ONE": {
-  "series_id": 4974,
-  "brand": "理想汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
  "路虎纯电SUV": {
   "series_id": 8451,
   "brand": "路虎",
@@ -21916,51 +21510,401 @@
   "price_low": null,
   "price_high": null
  },
- "岚图追光S": {
-  "series_id": 8472,
-  "brand": "岚图汽车",
+ "领克07GT": {
+  "series_id": 8861,
+  "brand": "领克",
+  "price_text": "15.78-17.78万",
+  "price_low": 15.78,
+  "price_high": 17.78
+ },
+ "领克10": {
+  "series_id": 8176,
+  "brand": "领克",
+  "price_text": "17.58-24.99万",
+  "price_low": 17.58,
+  "price_high": 24.99
+ },
+ "领克06": {
+  "series_id": 5555,
+  "brand": "领克",
+  "price_text": "11.76-12.96万",
+  "price_low": 11.76,
+  "price_high": 12.96
+ },
+ "领克01": {
+  "series_id": 4221,
+  "brand": "领克",
+  "price_text": "14.98-18.18万",
+  "price_low": 14.98,
+  "price_high": 18.18
+ },
+ "领克20": {
+  "series_id": 7812,
+  "brand": "领克",
+  "price_text": "12.38-16.38万",
+  "price_low": 12.38,
+  "price_high": 16.38
+ },
+ "领克09": {
+  "series_id": 7243,
+  "brand": "领克",
+  "price_text": "23.88-26.58万",
+  "price_low": 23.88,
+  "price_high": 26.58
+ },
+ "领克900": {
+  "series_id": 6334,
+  "brand": "领克",
+  "price_text": "29.98-41.69万",
+  "price_low": 29.98,
+  "price_high": 41.69
+ },
+ "领克GT": {
+  "series_id": 5557,
+  "brand": "领克",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "岚图追光": {
-  "series_id": 8866,
-  "brand": "岚图汽车",
-  "price_text": "25.28-38.59万",
-  "price_low": 25.28,
-  "price_high": 38.59
- },
- "岚图追光 L": {
-  "series_id": 8259,
-  "brand": "岚图汽车",
-  "price_text": "27.99-33.99万",
-  "price_low": 27.99,
-  "price_high": 33.99
- },
- "岚图FREE": {
-  "series_id": 7728,
-  "brand": "岚图汽车",
-  "price_text": "21.99-27.99万",
-  "price_low": 21.99,
-  "price_high": 27.99
- },
- "岚图梦想家": {
-  "series_id": 8291,
-  "brand": "岚图汽车",
-  "price_text": "32.99-70.99万",
-  "price_low": 32.99,
-  "price_high": 70.99
- },
- "ICOZY": {
-  "series_id": 7242,
-  "brand": "岚图汽车",
+ "领克03新能源": {
+  "series_id": 6070,
+  "brand": "领克",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "岚图iLand": {
-  "series_id": 5820,
-  "brand": "岚图汽车",
+ "LYNK概念车": {
+  "series_id": 4225,
+  "brand": "领克",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "领克Z10": {
+  "series_id": 5845,
+  "brand": "领克",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "01概念车": {
+  "series_id": 4224,
+  "brand": "领克",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "领克02": {
+  "series_id": 4840,
+  "brand": "领克",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "领克02新能源": {
+  "series_id": 5014,
+  "brand": "领克",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "领克05": {
+  "series_id": 5194,
+  "brand": "领克",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "领克Z20": {
+  "series_id": 6135,
+  "brand": "领克",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "冒险家": {
+  "series_id": 8830,
+  "brand": "长安林肯",
+  "price_text": "23.58-34.58万",
+  "price_low": 23.58,
+  "price_high": 34.58
+ },
+ "飞行家": {
+  "series_id": 5757,
+  "brand": "长安林肯",
+  "price_text": "50.98-70.08万",
+  "price_low": 50.98,
+  "price_high": 70.08
+ },
+ "冒险家新能源": {
+  "series_id": 5386,
+  "brand": "长安林肯",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "领航员": {
+  "series_id": 95,
+  "brand": "林肯",
+  "price_text": "125.80-145.80万",
+  "price_low": 125.8,
+  "price_high": 145.8
+ },
+ "冒险家(海外)": {
+  "series_id": 6165,
+  "brand": "林肯",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "航海家(进口)": {
+  "series_id": 5530,
+  "brand": "林肯",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "飞行家(进口)": {
+  "series_id": 4749,
+  "brand": "林肯",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "林肯Star": {
+  "series_id": 6725,
+  "brand": "林肯",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "林肯C": {
+  "series_id": 870,
+  "brand": "林肯",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "林肯MKZ": {
+  "series_id": 793,
+  "brand": "林肯",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "林肯LS": {
+  "series_id": 8172,
+  "brand": "林肯",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "林肯MKS": {
+  "series_id": 869,
+  "brand": "林肯",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "林肯大陆": {
+  "series_id": 3731,
+  "brand": "林肯",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Model K": {
+  "series_id": 5729,
+  "brand": "林肯",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Model L": {
+  "series_id": 4014,
+  "brand": "林肯",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "城市": {
+  "series_id": 103,
+  "brand": "林肯",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "林肯MKC": {
+  "series_id": 2991,
+  "brand": "林肯",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "林肯MKX": {
+  "series_id": 758,
+  "brand": "林肯",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "林肯MKT": {
+  "series_id": 5045,
+  "brand": "林肯",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "领航员壹号": {
+  "series_id": 6902,
+  "brand": "林肯",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "理想i6": {
+  "series_id": 8183,
+  "brand": "理想汽车",
+  "price_text": "24.98-26.98万",
+  "price_low": 24.98,
+  "price_high": 26.98
+ },
+ "理想i8": {
+  "series_id": 7727,
+  "brand": "理想汽车",
+  "price_text": "30.98-33.98万",
+  "price_low": 30.98,
+  "price_high": 33.98
+ },
+ "理想L6": {
+  "series_id": 6950,
+  "brand": "理想汽车",
+  "price_text": "24.98-24.98万",
+  "price_low": 24.98,
+  "price_high": 24.98
+ },
+ "理想L8": {
+  "series_id": 6910,
+  "brand": "理想汽车",
+  "price_text": "36.98-42.98万",
+  "price_low": 36.98,
+  "price_high": 42.98
+ },
+ "理想i9": {
+  "series_id": 8727,
+  "brand": "理想汽车",
+  "price_text": "36.98-36.98万",
+  "price_low": 36.98,
+  "price_high": 36.98
+ },
+ "理想L9": {
+  "series_id": 6576,
+  "brand": "理想汽车",
+  "price_text": "45.98-50.98万",
+  "price_low": 45.98,
+  "price_high": 50.98
+ },
+ "理想MEGA": {
+  "series_id": 6939,
+  "brand": "理想汽车",
+  "price_text": "50.98-50.98万",
+  "price_low": 50.98,
+  "price_high": 50.98
+ },
+ "理想轿车": {
+  "series_id": 8195,
+  "brand": "理想汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "理想L7": {
+  "series_id": 6949,
+  "brand": "理想汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "理想ONE": {
+  "series_id": 4974,
+  "brand": "理想汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "零跑C10": {
+  "series_id": 7382,
+  "brand": "零跑汽车",
+  "price_text": "12.28-14.28万",
+  "price_low": 12.28,
+  "price_high": 14.28
+ },
+ "零跑T03": {
+  "series_id": 8433,
+  "brand": "零跑汽车",
+  "price_text": "5.99-6.99万",
+  "price_low": 5.99,
+  "price_high": 6.99
+ },
+ "零跑A05": {
+  "series_id": 8569,
+  "brand": "零跑汽车",
+  "price_text": "6.39-9.09万",
+  "price_low": 6.39,
+  "price_high": 9.09
+ },
+ "零跑B01": {
+  "series_id": 8006,
+  "brand": "零跑汽车",
+  "price_text": "9.58-14.97万",
+  "price_low": 9.58,
+  "price_high": 14.97
+ },
+ "零跑B10": {
+  "series_id": 8278,
+  "brand": "零跑汽车",
+  "price_text": "9.98-14.98万",
+  "price_low": 9.98,
+  "price_high": 14.98
+ },
+ "零跑C11": {
+  "series_id": 5205,
+  "brand": "零跑汽车",
+  "price_text": "14.38-15.98万",
+  "price_low": 14.38,
+  "price_high": 15.98
+ },
+ "零跑C16": {
+  "series_id": 7674,
+  "brand": "零跑汽车",
+  "price_text": "14.58-16.98万",
+  "price_low": 14.58,
+  "price_high": 16.98
+ },
+ "零跑D19": {
+  "series_id": 8273,
+  "brand": "零跑汽车",
+  "price_text": "21.98-26.98万",
+  "price_low": 21.98,
+  "price_high": 26.98
+ },
+ "零跑D99": {
+  "series_id": 8298,
+  "brand": "零跑汽车",
+  "price_text": "24.98-33.98万",
+  "price_low": 24.98,
+  "price_high": 33.98
+ },
+ "零跑S01": {
+  "series_id": 4677,
+  "brand": "零跑汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "零跑C01": {
+  "series_id": 6161,
+  "brand": "零跑汽车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
@@ -22329,6 +22273,132 @@
   "price_low": null,
   "price_high": null
  },
+ "岚图追光S": {
+  "series_id": 8472,
+  "brand": "岚图汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "岚图追光": {
+  "series_id": 8866,
+  "brand": "岚图汽车",
+  "price_text": "25.28-38.59万",
+  "price_low": 25.28,
+  "price_high": 38.59
+ },
+ "岚图追光 L": {
+  "series_id": 8259,
+  "brand": "岚图汽车",
+  "price_text": "27.99-33.99万",
+  "price_low": 27.99,
+  "price_high": 33.99
+ },
+ "岚图FREE": {
+  "series_id": 7728,
+  "brand": "岚图汽车",
+  "price_text": "21.99-27.99万",
+  "price_low": 21.99,
+  "price_high": 27.99
+ },
+ "岚图梦想家": {
+  "series_id": 8291,
+  "brand": "岚图汽车",
+  "price_text": "32.99-70.99万",
+  "price_low": 32.99,
+  "price_high": 70.99
+ },
+ "ICOZY": {
+  "series_id": 7242,
+  "brand": "岚图汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "岚图iLand": {
+  "series_id": 5820,
+  "brand": "岚图汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "逐影": {
+  "series_id": 7361,
+  "brand": "劳斯莱斯",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "幻影": {
+  "series_id": 265,
+  "brand": "劳斯莱斯",
+  "price_text": "847.00-986.00万",
+  "price_low": 847.0,
+  "price_high": 986.0
+ },
+ "闪灵": {
+  "series_id": 6421,
+  "brand": "劳斯莱斯",
+  "price_text": "575.00-575.00万",
+  "price_low": 575.0,
+  "price_high": 575.0
+ },
+ "古思特": {
+  "series_id": 836,
+  "brand": "劳斯莱斯",
+  "price_text": "503.00-577.00万",
+  "price_low": 503.0,
+  "price_high": 577.0
+ },
+ "库里南": {
+  "series_id": 3778,
+  "brand": "劳斯莱斯",
+  "price_text": "691.00-745.00万",
+  "price_low": 691.0,
+  "price_high": 745.0
+ },
+ "浮影": {
+  "series_id": 8594,
+  "brand": "劳斯莱斯",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "魅影": {
+  "series_id": 3015,
+  "brand": "劳斯莱斯",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "幻影新能源": {
+  "series_id": 4636,
+  "brand": "劳斯莱斯",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "劳斯莱斯银影": {
+  "series_id": 3728,
+  "brand": "劳斯莱斯",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "慧影": {
+  "series_id": 4467,
+  "brand": "劳斯莱斯",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "曜影": {
+  "series_id": 3838,
+  "brand": "劳斯莱斯",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
  "Lanzador": {
   "series_id": 7358,
   "brand": "兰博基尼",
@@ -22437,160 +22507,6 @@
  "Veneno": {
   "series_id": 2215,
   "brand": "兰博基尼",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "逐影": {
-  "series_id": 7361,
-  "brand": "劳斯莱斯",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "幻影": {
-  "series_id": 265,
-  "brand": "劳斯莱斯",
-  "price_text": "847.00-986.00万",
-  "price_low": 847.0,
-  "price_high": 986.0
- },
- "闪灵": {
-  "series_id": 6421,
-  "brand": "劳斯莱斯",
-  "price_text": "575.00-575.00万",
-  "price_low": 575.0,
-  "price_high": 575.0
- },
- "古思特": {
-  "series_id": 836,
-  "brand": "劳斯莱斯",
-  "price_text": "503.00-577.00万",
-  "price_low": 503.0,
-  "price_high": 577.0
- },
- "库里南": {
-  "series_id": 3778,
-  "brand": "劳斯莱斯",
-  "price_text": "691.00-745.00万",
-  "price_low": 691.0,
-  "price_high": 745.0
- },
- "浮影": {
-  "series_id": 8594,
-  "brand": "劳斯莱斯",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "魅影": {
-  "series_id": 3015,
-  "brand": "劳斯莱斯",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "幻影新能源": {
-  "series_id": 4636,
-  "brand": "劳斯莱斯",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "劳斯莱斯银影": {
-  "series_id": 3728,
-  "brand": "劳斯莱斯",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "慧影": {
-  "series_id": 4467,
-  "brand": "劳斯莱斯",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "曜影": {
-  "series_id": 3838,
-  "brand": "劳斯莱斯",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "乐道L80": {
-  "series_id": 7687,
-  "brand": "蔚来",
-  "price_text": "24.28-27.98万",
-  "price_low": 24.28,
-  "price_high": 27.98
- },
- "乐道L90": {
-  "series_id": 8045,
-  "brand": "蔚来",
-  "price_text": "26.58-29.98万",
-  "price_low": 26.58,
-  "price_high": 29.98
- },
- "乐道纯电轿车": {
-  "series_id": 7688,
-  "brand": "蔚来",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "乐道L70": {
-  "series_id": 8859,
-  "brand": "蔚来",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "罗伦士烈马": {
-  "series_id": 7488,
-  "brand": "罗伦士",
-  "price_text": "45.98-59.80万",
-  "price_low": 45.98,
-  "price_high": 59.8
- },
- "别克GL8高定": {
-  "series_id": 7105,
-  "brand": "罗伦士",
-  "price_text": "34.99-36.99万",
-  "price_low": 34.99,
-  "price_high": 36.99
- },
- "罗伦士梦想家": {
-  "series_id": 8748,
-  "brand": "罗伦士",
-  "price_text": "32.99-80.99万",
-  "price_low": 32.99,
-  "price_high": 80.99
- },
- "锋坦弯刀": {
-  "series_id": 8739,
-  "brand": "罗伦士",
-  "price_text": "33.98-33.98万",
-  "price_low": 33.98,
-  "price_high": 33.98
- },
- "五十铃200P": {
-  "series_id": 8078,
-  "brand": "罗伦士",
-  "price_text": "28.98-29.98万",
-  "price_low": 28.98,
-  "price_high": 29.98
- },
- "罗伦士泰山": {
-  "series_id": 8079,
-  "brand": "罗伦士",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "格瑞维亚高定": {
-  "series_id": 4916,
-  "brand": "罗伦士",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
@@ -22805,100 +22721,121 @@
   "price_low": null,
   "price_high": null
  },
- "理念S1": {
-  "series_id": 2248,
-  "brand": "广汽本田",
+ "EMEYA": {
+  "series_id": 7378,
+  "brand": "莲花跑车",
+  "price_text": "52.80-100.80万",
+  "price_low": 52.8,
+  "price_high": 100.8
+ },
+ "FOR ME": {
+  "series_id": 8464,
+  "brand": "莲花跑车",
+  "price_text": "50.80-55.80万",
+  "price_low": 50.8,
+  "price_high": 55.8
+ },
+ "ELETRE": {
+  "series_id": 6649,
+  "brand": "莲花跑车",
+  "price_text": "64.80-95.30万",
+  "price_low": 64.8,
+  "price_high": 95.3
+ },
+ "EMIRA": {
+  "series_id": 6028,
+  "brand": "莲花跑车",
+  "price_text": "90.28-118.80万",
+  "price_low": 90.28,
+  "price_high": 118.8
+ },
+ "EVIJA": {
+  "series_id": 5331,
+  "brand": "莲花跑车",
+  "price_text": "2688.00-2688.00万",
+  "price_low": 2688.0,
+  "price_high": 2688.0
+ },
+ "E-R9": {
+  "series_id": 6043,
+  "brand": "莲花跑车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "广汽本田VE-1": {
-  "series_id": 5027,
-  "brand": "广汽本田",
+ "Theory 1": {
+  "series_id": 7868,
+  "brand": "莲花跑车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "蓝电E3": {
-  "series_id": 7270,
-  "brand": "赛力斯蓝电",
-  "price_text": "13.98-14.58万",
-  "price_low": 13.98,
-  "price_high": 14.58
- },
- "蓝电E5": {
-  "series_id": 7832,
-  "brand": "赛力斯蓝电",
-  "price_text": "9.98-15.39万",
-  "price_low": 9.98,
-  "price_high": 15.39
- },
- "雷丁A30": {
-  "series_id": 3561,
-  "brand": "雷丁",
+ "3-Eleven": {
+  "series_id": 3867,
+  "brand": "莲花跑车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "雷丁D50": {
-  "series_id": 3559,
-  "brand": "雷丁",
+ "Elan": {
+  "series_id": 2221,
+  "brand": "莲花跑车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "雷丁i3": {
-  "series_id": 5358,
-  "brand": "雷丁",
+ "Elise": {
+  "series_id": 272,
+  "brand": "莲花跑车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "雷丁芒果": {
-  "series_id": 5866,
-  "brand": "雷丁",
+ "Elite": {
+  "series_id": 2223,
+  "brand": "莲花跑车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "雷丁芒果Max": {
-  "series_id": 6740,
-  "brand": "雷丁",
+ "Esprit": {
+  "series_id": 330,
+  "brand": "莲花跑车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "雷丁芒果Pro": {
-  "series_id": 6522,
-  "brand": "雷丁",
+ "Eterne": {
+  "series_id": 2222,
+  "brand": "莲花跑车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "雷丁E60": {
-  "series_id": 3590,
-  "brand": "雷丁",
+ "Europa": {
+  "series_id": 2620,
+  "brand": "莲花跑车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "雷丁i5": {
-  "series_id": 5359,
-  "brand": "雷丁",
+ "Evora": {
+  "series_id": 681,
+  "brand": "莲花跑车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "雷丁V60": {
-  "series_id": 3560,
-  "brand": "雷丁",
+ "Excel": {
+  "series_id": 2621,
+  "brand": "莲花跑车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "雷丁i9": {
-  "series_id": 5360,
-  "brand": "雷丁",
+ "Exige": {
+  "series_id": 891,
+  "brand": "莲花跑车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
@@ -23302,215 +23239,138 @@
   "price_low": null,
   "price_high": null
  },
- "礼骊汽车V级": {
-  "series_id": 7663,
-  "brand": "礼骊汽车",
-  "price_text": "96.80-112.80万",
-  "price_low": 96.8,
-  "price_high": 112.8
+ "罗伦士烈马": {
+  "series_id": 7488,
+  "brand": "罗伦士",
+  "price_text": "45.98-59.80万",
+  "price_low": 45.98,
+  "price_high": 59.8
  },
- "礼骊汽车威霆": {
-  "series_id": 7845,
-  "brand": "礼骊汽车",
-  "price_text": "65.00-68.80万",
-  "price_low": 65.0,
-  "price_high": 68.8
+ "别克GL8高定": {
+  "series_id": 7105,
+  "brand": "罗伦士",
+  "price_text": "34.99-36.99万",
+  "price_low": 34.99,
+  "price_high": 36.99
  },
- "莱茵旅行者": {
-  "series_id": 6452,
-  "brand": "莱茵汽车",
-  "price_text": "66.00-138.00万",
-  "price_low": 66.0,
-  "price_high": 138.0
+ "罗伦士梦想家": {
+  "series_id": 8748,
+  "brand": "罗伦士",
+  "price_text": "32.99-80.99万",
+  "price_low": 32.99,
+  "price_high": 80.99
  },
- "EMEYA": {
-  "series_id": 7378,
-  "brand": "莲花跑车",
-  "price_text": "52.80-100.80万",
-  "price_low": 52.8,
-  "price_high": 100.8
+ "锋坦弯刀": {
+  "series_id": 8739,
+  "brand": "罗伦士",
+  "price_text": "33.98-33.98万",
+  "price_low": 33.98,
+  "price_high": 33.98
  },
- "FOR ME": {
-  "series_id": 8464,
-  "brand": "莲花跑车",
-  "price_text": "50.80-55.80万",
-  "price_low": 50.8,
-  "price_high": 55.8
+ "五十铃200P": {
+  "series_id": 8078,
+  "brand": "罗伦士",
+  "price_text": "28.98-29.98万",
+  "price_low": 28.98,
+  "price_high": 29.98
  },
- "ELETRE": {
-  "series_id": 6649,
-  "brand": "莲花跑车",
-  "price_text": "64.80-95.30万",
-  "price_low": 64.8,
-  "price_high": 95.3
- },
- "EMIRA": {
-  "series_id": 6028,
-  "brand": "莲花跑车",
-  "price_text": "90.28-118.80万",
-  "price_low": 90.28,
-  "price_high": 118.8
- },
- "EVIJA": {
-  "series_id": 5331,
-  "brand": "莲花跑车",
-  "price_text": "2688.00-2688.00万",
-  "price_low": 2688.0,
-  "price_high": 2688.0
- },
- "E-R9": {
-  "series_id": 6043,
-  "brand": "莲花跑车",
+ "罗伦士泰山": {
+  "series_id": 8079,
+  "brand": "罗伦士",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "Theory 1": {
-  "series_id": 7868,
-  "brand": "莲花跑车",
+ "格瑞维亚高定": {
+  "series_id": 4916,
+  "brand": "罗伦士",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "3-Eleven": {
-  "series_id": 3867,
-  "brand": "莲花跑车",
+ "理念S1": {
+  "series_id": 2248,
+  "brand": "广汽本田",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "Elan": {
-  "series_id": 2221,
-  "brand": "莲花跑车",
+ "广汽本田VE-1": {
+  "series_id": 5027,
+  "brand": "广汽本田",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "Elise": {
-  "series_id": 272,
-  "brand": "莲花跑车",
+ "雷丁A30": {
+  "series_id": 3561,
+  "brand": "雷丁",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "Elite": {
-  "series_id": 2223,
-  "brand": "莲花跑车",
+ "雷丁D50": {
+  "series_id": 3559,
+  "brand": "雷丁",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "Esprit": {
-  "series_id": 330,
-  "brand": "莲花跑车",
+ "雷丁i3": {
+  "series_id": 5358,
+  "brand": "雷丁",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "Eterne": {
-  "series_id": 2222,
-  "brand": "莲花跑车",
+ "雷丁芒果": {
+  "series_id": 5866,
+  "brand": "雷丁",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "Europa": {
-  "series_id": 2620,
-  "brand": "莲花跑车",
+ "雷丁芒果Max": {
+  "series_id": 6740,
+  "brand": "雷丁",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "Evora": {
-  "series_id": 681,
-  "brand": "莲花跑车",
+ "雷丁芒果Pro": {
+  "series_id": 6522,
+  "brand": "雷丁",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "Excel": {
-  "series_id": 2621,
-  "brand": "莲花跑车",
+ "雷丁E60": {
+  "series_id": 3590,
+  "brand": "雷丁",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "Exige": {
-  "series_id": 891,
-  "brand": "莲花跑车",
+ "雷丁i5": {
+  "series_id": 5359,
+  "brand": "雷丁",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "LEVC LX": {
-  "series_id": 5916,
-  "brand": "LEVC",
+ "雷丁V60": {
+  "series_id": 3560,
+  "brand": "雷丁",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "LEVC TX": {
-  "series_id": 5939,
-  "brand": "LEVC",
+ "雷丁i9": {
+  "series_id": 5360,
+  "brand": "雷丁",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
- },
- "LEVC LCV": {
-  "series_id": 6281,
-  "brand": "LEVC",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "LITE": {
-  "series_id": 4522,
-  "brand": "北汽新能源",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "凌宝BOX": {
-  "series_id": 5724,
-  "brand": "吉麦新能源",
-  "price_text": "4.19-6.19万",
-  "price_low": 4.19,
-  "price_high": 6.19
- },
- "凌宝uni": {
-  "series_id": 6436,
-  "brand": "吉麦新能源",
-  "price_text": "3.48-4.18万",
-  "price_low": 3.48,
-  "price_high": 4.18
- },
- "凌宝MC11": {
-  "series_id": 7135,
-  "brand": "吉麦新能源",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "凌宝COCO": {
-  "series_id": 6115,
-  "brand": "吉麦新能源",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "拉帝": {
-  "series_id": 8200,
-  "brand": "星驰汽车",
-  "price_text": "68.80-138.80万",
-  "price_low": 68.8,
-  "price_high": 138.8
- },
- "灵悉L": {
-  "series_id": 7407,
-  "brand": "东风本田",
-  "price_text": "14.98-15.58万",
-  "price_low": 14.98,
-  "price_high": 15.58
  },
  "欧酷曼": {
   "series_id": 845,
@@ -23659,13 +23519,6 @@
   "price_low": null,
   "price_high": null
  },
- "珑致G20金骑士": {
-  "series_id": 6679,
-  "brand": "珑致汽车",
-  "price_text": "38.80-39.80万",
-  "price_low": 38.8,
-  "price_high": 39.8
- },
  "竞速": {
   "series_id": 583,
   "brand": "莲花汽车",
@@ -23715,68 +23568,75 @@
   "price_low": null,
   "price_high": null
  },
- "菱势黄金仓": {
-  "series_id": 7489,
-  "brand": "五菱新能源",
-  "price_text": "7.38-18.80万",
-  "price_low": 7.38,
-  "price_high": 18.8
+ "凌宝BOX": {
+  "series_id": 5724,
+  "brand": "吉麦新能源",
+  "price_text": "4.19-6.19万",
+  "price_low": 4.19,
+  "price_high": 6.19
  },
- "菱势黄金卡": {
-  "series_id": 7300,
-  "brand": "五菱新能源",
-  "price_text": "8.98-18.08万",
-  "price_low": 8.98,
-  "price_high": 18.08
+ "凌宝uni": {
+  "series_id": 6436,
+  "brand": "吉麦新能源",
+  "price_text": "3.48-4.18万",
+  "price_low": 3.48,
+  "price_high": 4.18
  },
- "菱势7S": {
-  "series_id": 7408,
-  "brand": "五菱新能源",
+ "凌宝MC11": {
+  "series_id": 7135,
+  "brand": "吉麦新能源",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "菱势EV50": {
-  "series_id": 7755,
-  "brand": "五菱新能源",
-  "price_text": "13.68-13.68万",
-  "price_low": 13.68,
-  "price_high": 13.68
+ "凌宝COCO": {
+  "series_id": 6115,
+  "brand": "吉麦新能源",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
  },
- "予风EV50": {
-  "series_id": 8852,
-  "brand": "五菱新能源",
-  "price_text": "13.88-13.88万",
-  "price_low": 13.88,
-  "price_high": 13.88
+ "蓝电E3": {
+  "series_id": 7270,
+  "brand": "赛力斯蓝电",
+  "price_text": "13.98-14.58万",
+  "price_low": 13.98,
+  "price_high": 14.58
  },
- "菱势电卡": {
-  "series_id": 7756,
-  "brand": "五菱新能源",
-  "price_text": "13.18-13.18万",
-  "price_low": 13.18,
-  "price_high": 13.18
+ "蓝电E5": {
+  "series_id": 7832,
+  "brand": "赛力斯蓝电",
+  "price_text": "9.98-15.39万",
+  "price_low": 9.98,
+  "price_high": 15.39
  },
- "菱势黄金小卡": {
-  "series_id": 7912,
-  "brand": "五菱新能源",
-  "price_text": "8.80-19.58万",
-  "price_low": 8.8,
-  "price_high": 19.58
+ "LEVC LX": {
+  "series_id": 5916,
+  "brand": "LEVC",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
  },
- "凌R": {
-  "series_id": 7283,
-  "brand": "潍柴新能源商用车",
-  "price_text": "5.85-8.50万",
-  "price_low": 5.85,
-  "price_high": 8.5
+ "LEVC TX": {
+  "series_id": 5939,
+  "brand": "LEVC",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
  },
- "悦ER": {
-  "series_id": 7282,
-  "brand": "潍柴新能源商用车",
-  "price_text": "14.50-14.88万",
-  "price_low": 14.5,
-  "price_high": 14.88
+ "LEVC LCV": {
+  "series_id": 6281,
+  "brand": "LEVC",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "LITE": {
+  "series_id": 4522,
+  "brand": "北汽新能源",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
  },
  "风华": {
   "series_id": 571,
@@ -23848,33 +23708,40 @@
   "price_low": null,
   "price_high": null
  },
- "领汇e3": {
-  "series_id": 8700,
-  "brand": "比亚迪",
+ "龙程众骄VITO": {
+  "series_id": 5997,
+  "brand": "龙程汽车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "领汇e7": {
-  "series_id": 8522,
-  "brand": "比亚迪",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
+ "凌际威途系列": {
+  "series_id": 7256,
+  "brand": "LIMGENE凌际",
+  "price_text": "68.80-68.80万",
+  "price_low": 68.8,
+  "price_high": 68.8
  },
- "领汇M9": {
-  "series_id": 8524,
-  "brand": "比亚迪",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
+ "凌际卫士见山系列": {
+  "series_id": 7825,
+  "brand": "LIMGENE凌际",
+  "price_text": "128.80-148.80万",
+  "price_low": 128.8,
+  "price_high": 148.8
  },
- "领汇e5": {
-  "series_id": 8525,
-  "brand": "比亚迪",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
+ "凌际星云系列": {
+  "series_id": 6638,
+  "brand": "LIMGENE凌际",
+  "price_text": "98.80-146.20万",
+  "price_low": 98.8,
+  "price_high": 146.2
+ },
+ "莱茵旅行者": {
+  "series_id": 6452,
+  "brand": "莱茵汽车",
+  "price_text": "66.00-138.00万",
+  "price_low": 66.0,
+  "price_high": 138.0
  },
  "缤纷": {
   "series_id": 7368,
@@ -23981,27 +23848,6 @@
   "price_low": null,
   "price_high": null
  },
- "凌际威途系列": {
-  "series_id": 7256,
-  "brand": "LIMGENE凌际",
-  "price_text": "68.80-68.80万",
-  "price_low": 68.8,
-  "price_high": 68.8
- },
- "凌际卫士见山系列": {
-  "series_id": 7825,
-  "brand": "LIMGENE凌际",
-  "price_text": "128.80-148.80万",
-  "price_low": 128.8,
-  "price_high": 148.8
- },
- "凌际星云系列": {
-  "series_id": 6638,
-  "brand": "LIMGENE凌际",
-  "price_text": "98.80-146.20万",
-  "price_low": 98.8,
-  "price_high": 146.2
- },
  "Animal": {
   "series_id": 7041,
   "brand": "LIUX",
@@ -24016,12 +23862,47 @@
   "price_low": null,
   "price_high": null
  },
+ "乐道L80": {
+  "series_id": 7687,
+  "brand": "蔚来",
+  "price_text": "24.28-27.98万",
+  "price_low": 24.28,
+  "price_high": 27.98
+ },
+ "乐道L90": {
+  "series_id": 8045,
+  "brand": "蔚来",
+  "price_text": "26.58-29.98万",
+  "price_low": 26.58,
+  "price_high": 29.98
+ },
+ "乐道纯电轿车": {
+  "series_id": 7688,
+  "brand": "蔚来",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "乐道L70": {
+  "series_id": 8859,
+  "brand": "蔚来",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
  "新境": {
   "series_id": 4720,
   "brand": "阿斯顿·马丁",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
+ },
+ "拉帝": {
+  "series_id": 8200,
+  "brand": "星驰汽车",
+  "price_text": "68.80-138.80万",
+  "price_low": 68.8,
+  "price_high": 138.8
  },
  "Granta": {
   "series_id": 5728,
@@ -24079,6 +23960,34 @@
   "price_low": null,
   "price_high": null
  },
+ "灵悉L": {
+  "series_id": 7407,
+  "brand": "东风本田",
+  "price_text": "14.98-15.58万",
+  "price_low": 14.98,
+  "price_high": 15.58
+ },
+ "珑致G20金骑士": {
+  "series_id": 6679,
+  "brand": "珑致汽车",
+  "price_text": "38.80-39.80万",
+  "price_low": 38.8,
+  "price_high": 39.8
+ },
+ "礼骊汽车V级": {
+  "series_id": 7663,
+  "brand": "礼骊汽车",
+  "price_text": "96.80-112.80万",
+  "price_low": 96.8,
+  "price_high": 112.8
+ },
+ "礼骊汽车威霆": {
+  "series_id": 7845,
+  "brand": "礼骊汽车",
+  "price_text": "65.00-68.80万",
+  "price_low": 65.0,
+  "price_high": 68.8
+ },
  "天王星": {
   "series_id": 4667,
   "brand": "绿驰汽车",
@@ -24099,6 +24008,69 @@
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
+ },
+ "菱势黄金仓": {
+  "series_id": 7489,
+  "brand": "五菱新能源",
+  "price_text": "7.38-18.80万",
+  "price_low": 7.38,
+  "price_high": 18.8
+ },
+ "菱势黄金卡": {
+  "series_id": 7300,
+  "brand": "五菱新能源",
+  "price_text": "8.98-18.08万",
+  "price_low": 8.98,
+  "price_high": 18.08
+ },
+ "菱势7S": {
+  "series_id": 7408,
+  "brand": "五菱新能源",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "菱势EV50": {
+  "series_id": 7755,
+  "brand": "五菱新能源",
+  "price_text": "13.68-13.68万",
+  "price_low": 13.68,
+  "price_high": 13.68
+ },
+ "予风EV50": {
+  "series_id": 8852,
+  "brand": "五菱新能源",
+  "price_text": "13.88-13.88万",
+  "price_low": 13.88,
+  "price_high": 13.88
+ },
+ "菱势电卡": {
+  "series_id": 7756,
+  "brand": "五菱新能源",
+  "price_text": "13.18-13.18万",
+  "price_low": 13.18,
+  "price_high": 13.18
+ },
+ "菱势黄金小卡": {
+  "series_id": 7912,
+  "brand": "五菱新能源",
+  "price_text": "8.80-19.58万",
+  "price_low": 8.8,
+  "price_high": 19.58
+ },
+ "凌R": {
+  "series_id": 7283,
+  "brand": "潍柴新能源商用车",
+  "price_text": "5.85-8.50万",
+  "price_low": 5.85,
+  "price_high": 8.5
+ },
+ "悦ER": {
+  "series_id": 7282,
+  "brand": "潍柴新能源商用车",
+  "price_text": "14.50-14.88万",
+  "price_low": 14.5,
+  "price_high": 14.88
  },
  "Ypsilon": {
   "series_id": 7261,
@@ -24247,9 +24219,247 @@
   "price_low": null,
   "price_high": null
  },
- "龙程众骄VITO": {
-  "series_id": 5997,
-  "brand": "龙程汽车",
+ "领汇e3": {
+  "series_id": 8700,
+  "brand": "比亚迪",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "领汇e7": {
+  "series_id": 8522,
+  "brand": "比亚迪",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "领汇M9": {
+  "series_id": 8524,
+  "brand": "比亚迪",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "领汇e5": {
+  "series_id": 8525,
+  "brand": "比亚迪",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "MG5": {
+  "series_id": 6651,
+  "brand": "上汽集团",
+  "price_text": "6.79-9.89万",
+  "price_low": 6.79,
+  "price_high": 9.89
+ },
+ "MG6": {
+  "series_id": 835,
+  "brand": "上汽集团",
+  "price_text": "12.38-12.38万",
+  "price_low": 12.38,
+  "price_high": 12.38
+ },
+ "MG 07": {
+  "series_id": 8563,
+  "brand": "上汽集团",
+  "price_text": "10.89-15.99万",
+  "price_low": 10.89,
+  "price_high": 15.99
+ },
+ "MG7": {
+  "series_id": 531,
+  "brand": "上汽集团",
+  "price_text": "13.79-17.89万",
+  "price_low": 13.79,
+  "price_high": 17.89
+ },
+ "MG 4X": {
+  "series_id": 8564,
+  "brand": "上汽集团",
+  "price_text": "9.98-11.68万",
+  "price_low": 9.98,
+  "price_high": 11.68
+ },
+ "MG ES5": {
+  "series_id": 7805,
+  "brand": "上汽集团",
+  "price_text": "13.69-19.69万",
+  "price_low": 13.69,
+  "price_high": 19.69
+ },
+ "MG 3": {
+  "series_id": 5755,
+  "brand": "上汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "MG Go": {
+  "series_id": 8729,
+  "brand": "上汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "MG漫巡": {
+  "series_id": 6409,
+  "brand": "上汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "MG 5": {
+  "series_id": 6074,
+  "brand": "上汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "MG 07T": {
+  "series_id": 8871,
+  "brand": "上汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "名爵EZS纯电动": {
+  "series_id": 4948,
+  "brand": "上汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Cyber X": {
+  "series_id": 8094,
+  "brand": "上汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "MG V80": {
+  "series_id": 6067,
+  "brand": "上汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "名爵3": {
+  "series_id": 2147,
+  "brand": "上汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "名爵3SW": {
+  "series_id": 555,
+  "brand": "上汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "MG5天蝎座": {
+  "series_id": 6660,
+  "brand": "上汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "名爵6新能源": {
+  "series_id": 4605,
+  "brand": "上汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "锐行": {
+  "series_id": 3547,
+  "brand": "上汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "名爵ICON": {
+  "series_id": 2758,
+  "brand": "上汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "名爵ZS": {
+  "series_id": 4247,
+  "brand": "上汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Hector": {
+  "series_id": 5315,
+  "brand": "上汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "MG ONE": {
+  "series_id": 6300,
+  "brand": "上汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "MG领航": {
+  "series_id": 5903,
+  "brand": "上汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "MG领航新能源": {
+  "series_id": 5965,
+  "brand": "上汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "名爵HS": {
+  "series_id": 4868,
+  "brand": "上汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "名爵HS新能源": {
+  "series_id": 5311,
+  "brand": "上汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "名爵iGS": {
+  "series_id": 3815,
+  "brand": "上汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "锐腾": {
+  "series_id": 3065,
+  "brand": "上汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "名爵IS32": {
+  "series_id": 4816,
+  "brand": "上汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "名爵TF": {
+  "series_id": 4395,
+  "brand": "上汽集团",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
@@ -24555,222 +24765,26 @@
   "price_low": null,
   "price_high": null
  },
- "MG5": {
-  "series_id": 6651,
-  "brand": "上汽集团",
-  "price_text": "6.79-9.89万",
-  "price_low": 6.79,
-  "price_high": 9.89
+ "猛士M800": {
+  "series_id": 7542,
+  "brand": "猛士科技",
+  "price_text": "87.90-97.90万",
+  "price_low": 87.9,
+  "price_high": 97.9
  },
- "MG6": {
-  "series_id": 835,
-  "brand": "上汽集团",
-  "price_text": "12.38-12.38万",
-  "price_low": 12.38,
-  "price_high": 12.38
+ "猛士X700": {
+  "series_id": 7668,
+  "brand": "猛士科技",
+  "price_text": "21.98-27.98万",
+  "price_low": 21.98,
+  "price_high": 27.98
  },
- "MG 07": {
-  "series_id": 8563,
-  "brand": "上汽集团",
-  "price_text": "10.89-15.99万",
-  "price_low": 10.89,
-  "price_high": 15.99
- },
- "MG7": {
-  "series_id": 531,
-  "brand": "上汽集团",
-  "price_text": "13.79-17.89万",
-  "price_low": 13.79,
-  "price_high": 17.89
- },
- "MG 4X": {
-  "series_id": 8564,
-  "brand": "上汽集团",
-  "price_text": "9.98-11.68万",
-  "price_low": 9.98,
-  "price_high": 11.68
- },
- "MG ES5": {
-  "series_id": 7805,
-  "brand": "上汽集团",
-  "price_text": "13.69-19.69万",
-  "price_low": 13.69,
-  "price_high": 19.69
- },
- "MG 3": {
-  "series_id": 5755,
-  "brand": "上汽集团",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "MG Go": {
-  "series_id": 8729,
-  "brand": "上汽集团",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "MG漫巡": {
-  "series_id": 6409,
-  "brand": "上汽集团",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "MG 5": {
-  "series_id": 6074,
-  "brand": "上汽集团",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "MG 07T": {
-  "series_id": 8871,
-  "brand": "上汽集团",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "名爵EZS纯电动": {
-  "series_id": 4948,
-  "brand": "上汽集团",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Cyber X": {
-  "series_id": 8094,
-  "brand": "上汽集团",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "MG V80": {
-  "series_id": 6067,
-  "brand": "上汽集团",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "名爵3": {
-  "series_id": 2147,
-  "brand": "上汽集团",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "名爵3SW": {
-  "series_id": 555,
-  "brand": "上汽集团",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "MG5天蝎座": {
-  "series_id": 6660,
-  "brand": "上汽集团",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "名爵6新能源": {
-  "series_id": 4605,
-  "brand": "上汽集团",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "锐行": {
-  "series_id": 3547,
-  "brand": "上汽集团",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "名爵ICON": {
-  "series_id": 2758,
-  "brand": "上汽集团",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "名爵ZS": {
-  "series_id": 4247,
-  "brand": "上汽集团",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Hector": {
-  "series_id": 5315,
-  "brand": "上汽集团",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "MG ONE": {
-  "series_id": 6300,
-  "brand": "上汽集团",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "MG领航": {
-  "series_id": 5903,
-  "brand": "上汽集团",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "MG领航新能源": {
-  "series_id": 5965,
-  "brand": "上汽集团",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "名爵HS": {
-  "series_id": 4868,
-  "brand": "上汽集团",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "名爵HS新能源": {
-  "series_id": 5311,
-  "brand": "上汽集团",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "名爵iGS": {
-  "series_id": 3815,
-  "brand": "上汽集团",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "锐腾": {
-  "series_id": 3065,
-  "brand": "上汽集团",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "名爵IS32": {
-  "series_id": 4816,
-  "brand": "上汽集团",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "名爵TF": {
-  "series_id": 4395,
-  "brand": "上汽集团",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
+ "猛士917": {
+  "series_id": 6907,
+  "brand": "猛士科技",
+  "price_text": "63.77-109.80万",
+  "price_low": 63.77,
+  "price_high": 109.8
  },
  "Levante": {
   "series_id": 5890,
@@ -24807,8 +24821,15 @@
   "price_low": null,
   "price_high": null
  },
- "Ghibli": {
+ "Tridente": {
   "series_id": 7071,
+  "brand": "玛莎拉蒂",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Ghibli": {
+  "series_id": 3060,
   "brand": "玛莎拉蒂",
   "price_text": "暂无",
   "price_low": null,
@@ -25024,6 +25045,20 @@
   "price_low": null,
   "price_high": null
  },
+ "迈巴赫": {
+  "series_id": 389,
+  "brand": "迈巴赫",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Exelero": {
+  "series_id": 2349,
+  "brand": "迈巴赫",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
  "迈莎锐烈马": {
   "series_id": 7492,
   "brand": "Mansory",
@@ -25227,40 +25262,19 @@
   "price_low": null,
   "price_high": null
  },
- "迈巴赫": {
-  "series_id": 389,
-  "brand": "迈巴赫",
+ "银燕H500": {
+  "series_id": 8667,
+  "brand": "美景房车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "Exelero": {
-  "series_id": 2349,
-  "brand": "迈巴赫",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "摩登汽车MD12": {
-  "series_id": 6812,
-  "brand": "摩登汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "敏微ET1": {
-  "series_id": 6876,
-  "brand": "敏安汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "敏安MX-6": {
-  "series_id": 5399,
-  "brand": "敏安汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
+ "iMAX8全家版": {
+  "series_id": 7004,
+  "brand": "联合改装",
+  "price_text": "36.28-39.28万",
+  "price_low": 36.28,
+  "price_high": 39.28
  },
  "迈迈": {
   "series_id": 3488,
@@ -25332,40 +25346,26 @@
   "price_low": null,
   "price_high": null
  },
- "猛士M800": {
-  "series_id": 7542,
-  "brand": "猛士科技",
-  "price_text": "87.90-97.90万",
-  "price_low": 87.9,
-  "price_high": 97.9
- },
- "猛士X700": {
-  "series_id": 7668,
-  "brand": "猛士科技",
-  "price_text": "21.98-27.98万",
-  "price_low": 21.98,
-  "price_high": 27.98
- },
- "猛士917": {
-  "series_id": 6907,
-  "brand": "猛士科技",
-  "price_text": "63.77-109.80万",
-  "price_low": 63.77,
-  "price_high": 109.8
- },
- "银燕H500": {
-  "series_id": 8667,
-  "brand": "美景房车",
+ "摩登汽车MD12": {
+  "series_id": 6812,
+  "brand": "摩登汽车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "iMAX8全家版": {
-  "series_id": 7004,
-  "brand": "联合改装",
-  "price_text": "36.28-39.28万",
-  "price_low": 36.28,
-  "price_high": 39.28
+ "敏微ET1": {
+  "series_id": 6876,
+  "brand": "敏安汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "敏安MX-6": {
+  "series_id": 5399,
+  "brand": "敏安汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
  },
  "哪吒AYA": {
   "series_id": 7337,
@@ -25731,6 +25731,139 @@
   "price_low": null,
   "price_high": null
  },
+ "讴歌TLX-L": {
+  "series_id": 4381,
+  "brand": "广汽讴歌",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "讴歌CDX": {
+  "series_id": 4096,
+  "brand": "广汽讴歌",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "讴歌RDX": {
+  "series_id": 4820,
+  "brand": "广汽讴歌",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "讴歌ILX": {
+  "series_id": 2642,
+  "brand": "讴歌",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "讴歌TLX": {
+  "series_id": 7833,
+  "brand": "讴歌",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "讴歌RLX": {
+  "series_id": 2748,
+  "brand": "讴歌",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "讴歌ADX": {
+  "series_id": 7938,
+  "brand": "讴歌",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "讴歌MDX": {
+  "series_id": 8691,
+  "brand": "讴歌",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "讴歌ZDX新能源": {
+  "series_id": 6965,
+  "brand": "讴歌",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "NEXERA": {
+  "series_id": 8776,
+  "brand": "讴歌",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "讴歌ARX-06": {
+  "series_id": 6874,
+  "brand": "讴歌",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "讴歌NSX": {
+  "series_id": 2710,
+  "brand": "讴歌",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "讴歌CSX": {
+  "series_id": 5721,
+  "brand": "讴歌",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "讴歌TL": {
+  "series_id": 479,
+  "brand": "讴歌",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "讴歌TSX": {
+  "series_id": 755,
+  "brand": "讴歌",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "讴歌Type S": {
+  "series_id": 5388,
+  "brand": "讴歌",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "讴歌RL": {
+  "series_id": 464,
+  "brand": "讴歌",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "SUV-X": {
+  "series_id": 3109,
+  "brand": "讴歌",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "讴歌ZDX": {
+  "series_id": 806,
+  "brand": "讴歌",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
  "欧宝Corsa": {
   "series_id": 7346,
   "brand": "欧宝",
@@ -25871,139 +26004,6 @@
   "price_low": null,
   "price_high": null
  },
- "讴歌TLX-L": {
-  "series_id": 4381,
-  "brand": "广汽讴歌",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "讴歌CDX": {
-  "series_id": 4096,
-  "brand": "广汽讴歌",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "讴歌RDX": {
-  "series_id": 4820,
-  "brand": "广汽讴歌",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "讴歌ILX": {
-  "series_id": 2642,
-  "brand": "讴歌",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "讴歌TLX": {
-  "series_id": 7833,
-  "brand": "讴歌",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "讴歌RLX": {
-  "series_id": 2748,
-  "brand": "讴歌",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "讴歌ADX": {
-  "series_id": 7938,
-  "brand": "讴歌",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "讴歌MDX": {
-  "series_id": 8691,
-  "brand": "讴歌",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "讴歌ZDX新能源": {
-  "series_id": 6965,
-  "brand": "讴歌",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "NEXERA": {
-  "series_id": 8776,
-  "brand": "讴歌",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "讴歌ARX-06": {
-  "series_id": 6874,
-  "brand": "讴歌",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "讴歌NSX": {
-  "series_id": 2710,
-  "brand": "讴歌",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "讴歌CSX": {
-  "series_id": 5721,
-  "brand": "讴歌",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "讴歌TL": {
-  "series_id": 479,
-  "brand": "讴歌",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "讴歌TSX": {
-  "series_id": 755,
-  "brand": "讴歌",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "讴歌Type S": {
-  "series_id": 5388,
-  "brand": "讴歌",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "讴歌RL": {
-  "series_id": 464,
-  "brand": "讴歌",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "SUV-X": {
-  "series_id": 3109,
-  "brand": "讴歌",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "讴歌ZDX": {
-  "series_id": 806,
-  "brand": "讴歌",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
  "欧朗": {
   "series_id": 2563,
   "brand": "一汽欧朗",
@@ -26021,6 +26021,55 @@
  "活越神童01": {
   "series_id": 7562,
   "brand": "欧铃汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "朋克多多": {
+  "series_id": 6051,
+  "brand": "御捷新能源",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "朋克啦啦": {
+  "series_id": 6052,
+  "brand": "御捷新能源",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "朋克美美": {
+  "series_id": 6014,
+  "brand": "御捷新能源",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Alisea": {
+  "series_id": 7665,
+  "brand": "帕加尼",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Huayra": {
+  "series_id": 2263,
+  "brand": "帕加尼",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Utopia": {
+  "series_id": 6747,
+  "brand": "帕加尼",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Zonda": {
+  "series_id": 366,
+  "brand": "帕加尼",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
@@ -26084,55 +26133,6 @@
  "HEMERA": {
   "series_id": 3102,
   "brand": "佩奇奥",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Alisea": {
-  "series_id": 7665,
-  "brand": "帕加尼",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Huayra": {
-  "series_id": 2263,
-  "brand": "帕加尼",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Utopia": {
-  "series_id": 6747,
-  "brand": "帕加尼",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Zonda": {
-  "series_id": 366,
-  "brand": "帕加尼",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "朋克多多": {
-  "series_id": 6051,
-  "brand": "御捷新能源",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "朋克啦啦": {
-  "series_id": 6052,
-  "brand": "御捷新能源",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "朋克美美": {
-  "series_id": 6014,
-  "brand": "御捷新能源",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
@@ -29126,13 +29126,6 @@
   "price_low": null,
   "price_high": null
  },
- "尚界H5": {
-  "series_id": 8833,
-  "brand": "SAIC 尚界",
-  "price_text": "15.98-19.98万",
-  "price_low": 15.98,
-  "price_high": 19.98
- },
  "神行者8": {
   "series_id": 8579,
   "brand": "奇瑞捷豹路虎",
@@ -29140,93 +29133,352 @@
   "price_low": 30.99,
   "price_high": 45.99
  },
- "思皓E20X": {
-  "series_id": 4795,
-  "brand": "江淮大众",
+ "SWM斯威G05": {
+  "series_id": 6781,
+  "brand": "SWM斯威汽车",
+  "price_text": "8.69-11.69万",
+  "price_low": 8.69,
+  "price_high": 11.69
+ },
+ "SWM斯威大虎": {
+  "series_id": 6592,
+  "brand": "SWM斯威汽车",
+  "price_text": "5.69-5.99万",
+  "price_low": 5.69,
+  "price_high": 5.99
+ },
+ "SWM钢铁侠": {
+  "series_id": 7119,
+  "brand": "SWM斯威汽车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "花仙子": {
-  "series_id": 5973,
-  "brand": "江汽集团",
-  "price_text": "5.99-7.49万",
-  "price_low": 5.99,
-  "price_high": 7.49
- },
- "思皓A5": {
-  "series_id": 5914,
-  "brand": "江汽集团",
-  "price_text": "9.88-10.58万",
-  "price_low": 9.88,
-  "price_high": 10.58
- },
- "思皓QX": {
-  "series_id": 6897,
-  "brand": "江汽集团",
+ "SWM斯威G01": {
+  "series_id": 4433,
+  "brand": "SWM斯威汽车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "思皓E50A": {
-  "series_id": 5833,
-  "brand": "江汽集团",
+ "SWM斯威X3": {
+  "series_id": 8143,
+  "brand": "SWM斯威汽车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "思皓爱跑": {
-  "series_id": 6683,
-  "brand": "江汽集团",
+ "SWM斯威X7": {
+  "series_id": 4151,
+  "brand": "SWM斯威汽车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "思皓曜": {
-  "series_id": 6319,
-  "brand": "江汽集团",
+ "SWM斯威X2": {
+  "series_id": 5098,
+  "brand": "SWM斯威汽车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "思皓E40X": {
-  "series_id": 5832,
-  "brand": "江汽集团",
+ "尚界H5": {
+  "series_id": 8833,
+  "brand": "SAIC 尚界",
+  "price_text": "15.98-19.98万",
+  "price_low": 15.98,
+  "price_high": 19.98
+ },
+ "三菱D:X": {
+  "series_id": 7340,
+  "brand": "三菱",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "思皓X4": {
-  "series_id": 5983,
-  "brand": "江汽集团",
+ "三菱eK新能源": {
+  "series_id": 7017,
+  "brand": "三菱",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "爱跑S": {
-  "series_id": 6439,
-  "brand": "江汽集团",
+ "Colt": {
+  "series_id": 760,
+  "brand": "三菱",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "思皓X6": {
-  "series_id": 6389,
-  "brand": "江汽集团",
+ "Mirage": {
+  "series_id": 2588,
+  "brand": "三菱",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "思皓X7": {
-  "series_id": 5984,
-  "brand": "江汽集团",
+ "ASX劲炫新能源": {
+  "series_id": 6945,
+  "brand": "三菱",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "思皓X8": {
-  "series_id": 5641,
-  "brand": "江汽集团",
+ "Grandis": {
+  "series_id": 1018,
+  "brand": "三菱",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "三菱XFC": {
+  "series_id": 4722,
+  "brand": "三菱",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "奕歌(海外)": {
+  "series_id": 4308,
+  "brand": "三菱",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "帕杰罗(进口)": {
+  "series_id": 5900,
+  "brand": "三菱",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Delica": {
+  "series_id": 4996,
+  "brand": "三菱",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Xpander": {
+  "series_id": 4500,
+  "brand": "三菱",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "三菱L200": {
+  "series_id": 5743,
+  "brand": "三菱",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "三菱eK": {
+  "series_id": 3219,
+  "brand": "三菱",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Attrage": {
+  "series_id": 3145,
+  "brand": "三菱",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "三菱i": {
+  "series_id": 2287,
+  "brand": "三菱",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "LANCER": {
+  "series_id": 369,
+  "brand": "三菱",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "三菱G4": {
+  "series_id": 3348,
+  "brand": "三菱",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Galant": {
+  "series_id": 6620,
+  "brand": "三菱",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "三菱eX": {
+  "series_id": 3932,
+  "brand": "三菱",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "欧蓝德(进口)": {
+  "series_id": 5459,
+  "brand": "三菱",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Endeavor": {
+  "series_id": 4203,
+  "brand": "三菱",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "三菱e-Yi": {
+  "series_id": 2332,
+  "brand": "三菱",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "格蓝迪": {
+  "series_id": 3252,
+  "brand": "三菱",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "三菱AR": {
+  "series_id": 3254,
+  "brand": "三菱",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "三菱XM": {
+  "series_id": 4180,
+  "brand": "三菱",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "三菱3000GT": {
+  "series_id": 2648,
+  "brand": "三菱",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "三菱RA": {
+  "series_id": 848,
+  "brand": "三菱",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "伊柯丽斯": {
+  "series_id": 651,
+  "brand": "三菱",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "三菱GR-HEV": {
+  "series_id": 2815,
+  "brand": "三菱",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "欧蓝德经典": {
+  "series_id": 25,
+  "brand": "北京吉普",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "帕杰罗速跑": {
+  "series_id": 24,
+  "brand": "北京吉普",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "风迪思": {
+  "series_id": 3131,
+  "brand": "东南汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "蓝瑟": {
+  "series_id": 458,
+  "brand": "东南汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "翼神": {
+  "series_id": 873,
+  "brand": "东南汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "三菱戈蓝": {
+  "series_id": 483,
+  "brand": "东南汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "君阁": {
+  "series_id": 668,
+  "brand": "东南汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "菱绅": {
+  "series_id": 128,
+  "brand": "东南汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "劲炫ASX": {
+  "series_id": 6154,
+  "brand": "广汽三菱",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "欧蓝德": {
+  "series_id": 4147,
+  "brand": "广汽三菱",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "奕歌": {
+  "series_id": 4807,
+  "brand": "广汽三菱",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "帕杰罗·劲畅": {
+  "series_id": 3008,
+  "brand": "广汽三菱",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "帕杰罗": {
+  "series_id": 377,
+  "brand": "广汽三菱",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
@@ -29546,398 +29798,6 @@
   "price_low": null,
   "price_high": null
  },
- "三菱D:X": {
-  "series_id": 7340,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "三菱eK新能源": {
-  "series_id": 7017,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Colt": {
-  "series_id": 760,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Mirage": {
-  "series_id": 2588,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "ASX劲炫新能源": {
-  "series_id": 6945,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Grandis": {
-  "series_id": 1018,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "三菱XFC": {
-  "series_id": 4722,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "奕歌(海外)": {
-  "series_id": 4308,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "帕杰罗(进口)": {
-  "series_id": 5900,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Delica": {
-  "series_id": 4996,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Xpander": {
-  "series_id": 4500,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "三菱L200": {
-  "series_id": 5743,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "三菱eK": {
-  "series_id": 3219,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Attrage": {
-  "series_id": 3145,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "三菱i": {
-  "series_id": 2287,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "LANCER": {
-  "series_id": 369,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "三菱G4": {
-  "series_id": 3348,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Galant": {
-  "series_id": 6620,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "三菱eX": {
-  "series_id": 3932,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "欧蓝德(进口)": {
-  "series_id": 5459,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Endeavor": {
-  "series_id": 4203,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "三菱e-Yi": {
-  "series_id": 2332,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "格蓝迪": {
-  "series_id": 3252,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "三菱AR": {
-  "series_id": 3254,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "三菱XM": {
-  "series_id": 4180,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "三菱3000GT": {
-  "series_id": 2648,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "三菱RA": {
-  "series_id": 848,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "伊柯丽斯": {
-  "series_id": 651,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "三菱GR-HEV": {
-  "series_id": 2815,
-  "brand": "三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "欧蓝德经典": {
-  "series_id": 25,
-  "brand": "北京吉普",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "帕杰罗速跑": {
-  "series_id": 24,
-  "brand": "北京吉普",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "风迪思": {
-  "series_id": 3131,
-  "brand": "东南汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "蓝瑟": {
-  "series_id": 458,
-  "brand": "东南汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "翼神": {
-  "series_id": 873,
-  "brand": "东南汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "三菱戈蓝": {
-  "series_id": 483,
-  "brand": "东南汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "君阁": {
-  "series_id": 668,
-  "brand": "东南汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "菱绅": {
-  "series_id": 128,
-  "brand": "东南汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "劲炫ASX": {
-  "series_id": 6154,
-  "brand": "广汽三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "欧蓝德": {
-  "series_id": 4147,
-  "brand": "广汽三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "奕歌": {
-  "series_id": 4807,
-  "brand": "广汽三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "帕杰罗·劲畅": {
-  "series_id": 3008,
-  "brand": "广汽三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "帕杰罗": {
-  "series_id": 377,
-  "brand": "广汽三菱",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "思铭": {
-  "series_id": 2751,
-  "brand": "东风本田",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "东风本田M-NV": {
-  "series_id": 5787,
-  "brand": "东风本田",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "东风本田X-NV": {
-  "series_id": 5267,
-  "brand": "东风本田",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Saab 92": {
-  "series_id": 2635,
-  "brand": "萨博",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Saab 96": {
-  "series_id": 2632,
-  "brand": "萨博",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Saab 900": {
-  "series_id": 2630,
-  "brand": "萨博",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Saab 93": {
-  "series_id": 2636,
-  "brand": "萨博",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Saab 9-3": {
-  "series_id": 343,
-  "brand": "萨博",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Saab 99": {
-  "series_id": 6539,
-  "brand": "萨博",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Saab 9-5": {
-  "series_id": 2631,
-  "brand": "萨博",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Saab 9-7": {
-  "series_id": 2067,
-  "brand": "萨博",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "PhoeniX": {
-  "series_id": 2289,
-  "brand": "萨博",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Saab 9-X": {
-  "series_id": 741,
-  "brand": "萨博",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Sonett": {
-  "series_id": 2637,
-  "brand": "萨博",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
  "赛力斯7": {
   "series_id": 7387,
   "brand": "赛力斯汽车",
@@ -29973,12 +29833,96 @@
   "price_low": null,
   "price_high": null
  },
- "世极": {
-  "series_id": 7388,
-  "brand": "丰田",
-  "price_text": "198.00-198.00万",
-  "price_low": 198.0,
-  "price_high": 198.0
+ "思皓E20X": {
+  "series_id": 4795,
+  "brand": "江淮大众",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "花仙子": {
+  "series_id": 5973,
+  "brand": "江汽集团",
+  "price_text": "5.99-7.49万",
+  "price_low": 5.99,
+  "price_high": 7.49
+ },
+ "思皓A5": {
+  "series_id": 5914,
+  "brand": "江汽集团",
+  "price_text": "9.88-10.58万",
+  "price_low": 9.88,
+  "price_high": 10.58
+ },
+ "思皓QX": {
+  "series_id": 6897,
+  "brand": "江汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "思皓E50A": {
+  "series_id": 5833,
+  "brand": "江汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "思皓爱跑": {
+  "series_id": 6683,
+  "brand": "江汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "思皓曜": {
+  "series_id": 6319,
+  "brand": "江汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "思皓E40X": {
+  "series_id": 5832,
+  "brand": "江汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "思皓X4": {
+  "series_id": 5983,
+  "brand": "江汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "爱跑S": {
+  "series_id": 6439,
+  "brand": "江汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "思皓X6": {
+  "series_id": 6389,
+  "brand": "江汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "思皓X7": {
+  "series_id": 5984,
+  "brand": "江汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "思皓X8": {
+  "series_id": 5641,
+  "brand": "江汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
  },
  "示界06": {
   "series_id": 8043,
@@ -29987,51 +29931,9 @@
   "price_low": 12.58,
   "price_high": 12.58
  },
- "Scion iQ": {
-  "series_id": 2386,
-  "brand": "Scion",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Scion iA": {
-  "series_id": 3769,
-  "brand": "Scion",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Scion xA": {
-  "series_id": 2385,
-  "brand": "Scion",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Scion xB": {
-  "series_id": 2382,
-  "brand": "Scion",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Scion xD": {
-  "series_id": 2384,
-  "brand": "Scion",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Scion iM": {
-  "series_id": 3660,
-  "brand": "Scion",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Scion tC": {
-  "series_id": 3962,
-  "brand": "Scion",
+ "Cobra": {
+  "series_id": 5447,
+  "brand": "SHELBY",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
@@ -30046,55 +29948,6 @@
  "SS GT": {
   "series_id": 5940,
   "brand": "松散机车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "SWM斯威G05": {
-  "series_id": 6781,
-  "brand": "SWM斯威汽车",
-  "price_text": "8.69-11.69万",
-  "price_low": 8.69,
-  "price_high": 11.69
- },
- "SWM斯威大虎": {
-  "series_id": 6592,
-  "brand": "SWM斯威汽车",
-  "price_text": "5.69-5.99万",
-  "price_low": 5.69,
-  "price_high": 5.99
- },
- "SWM钢铁侠": {
-  "series_id": 7119,
-  "brand": "SWM斯威汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "SWM斯威G01": {
-  "series_id": 4433,
-  "brand": "SWM斯威汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "SWM斯威X3": {
-  "series_id": 8143,
-  "brand": "SWM斯威汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "SWM斯威X7": {
-  "series_id": 4151,
-  "brand": "SWM斯威汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "SWM斯威X2": {
-  "series_id": 5098,
-  "brand": "SWM斯威汽车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
@@ -30116,174 +29969,6 @@
  "跃进大拿T2": {
   "series_id": 8408,
   "brand": "上汽集团",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "斯达泰克-卫士": {
-  "series_id": 3849,
-  "brand": "斯达泰克",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "斯达泰克-揽胜": {
-  "series_id": 7097,
-  "brand": "斯达泰克",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "申龙V6": {
-  "series_id": 6367,
-  "brand": "申龙汽车",
-  "price_text": "13.88-13.88万",
-  "price_low": 13.88,
-  "price_high": 13.88
- },
- "申龙地上铁510": {
-  "series_id": 6854,
-  "brand": "申龙汽车",
-  "price_text": "13.58-13.58万",
-  "price_low": 13.58,
-  "price_high": 13.58
- },
- "速达SD01": {
-  "series_id": 5869,
-  "brand": "速达电动汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "速达SA01": {
-  "series_id": 5868,
-  "brand": "速达电动汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Terra皮卡": {
-  "series_id": 7910,
-  "brand": "Scout",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "SVEN": {
-  "series_id": 5145,
-  "brand": "Share2Drive",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Cobra": {
-  "series_id": 5447,
-  "brand": "SHELBY",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "SIN R1": {
-  "series_id": 4060,
-  "brand": "SIN CARS",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Sion": {
-  "series_id": 5313,
-  "brand": "Sono Motors",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "VISION-S": {
-  "series_id": 5572,
-  "brand": "SONY",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Spofec魅影": {
-  "series_id": 6351,
-  "brand": "Novitec",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Spofec曜影": {
-  "series_id": 6128,
-  "brand": "Novitec",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Chaos": {
-  "series_id": 6425,
-  "brand": "Spyros Panopoulos",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Tuatara": {
-  "series_id": 2398,
-  "brand": "SSC",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Ultimate": {
-  "series_id": 2399,
-  "brand": "SSC",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "STI E-RA": {
-  "series_id": 6615,
-  "brand": "斯巴鲁",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "鲲": {
-  "series_id": 6416,
-  "brand": "上汽集团",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "上海SH760": {
-  "series_id": 2982,
-  "brand": "上汽集团",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "世爵C8": {
-  "series_id": 599,
-  "brand": "世爵",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "世爵D12": {
-  "series_id": 654,
-  "brand": "世爵",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "世爵B6": {
-  "series_id": 3025,
-  "brand": "世爵",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "世爵C12": {
-  "series_id": 742,
-  "brand": "世爵",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
@@ -30470,9 +30155,23 @@
   "price_low": null,
   "price_high": null
  },
- "机甲龙": {
-  "series_id": 6497,
-  "brand": "沙龙汽车",
+ "思铭": {
+  "series_id": 2751,
+  "brand": "东风本田",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "东风本田M-NV": {
+  "series_id": 5787,
+  "brand": "东风本田",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "东风本田X-NV": {
+  "series_id": 5267,
+  "brand": "东风本田",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
@@ -30490,6 +30189,293 @@
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
+ },
+ "Saab 92": {
+  "series_id": 2635,
+  "brand": "萨博",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Saab 96": {
+  "series_id": 2632,
+  "brand": "萨博",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Saab 900": {
+  "series_id": 2630,
+  "brand": "萨博",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Saab 93": {
+  "series_id": 2636,
+  "brand": "萨博",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Saab 9-3": {
+  "series_id": 343,
+  "brand": "萨博",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Saab 99": {
+  "series_id": 6539,
+  "brand": "萨博",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Saab 9-5": {
+  "series_id": 2631,
+  "brand": "萨博",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Saab 9-7": {
+  "series_id": 2067,
+  "brand": "萨博",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "PhoeniX": {
+  "series_id": 2289,
+  "brand": "萨博",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Saab 9-X": {
+  "series_id": 741,
+  "brand": "萨博",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Sonett": {
+  "series_id": 2637,
+  "brand": "萨博",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Scion iQ": {
+  "series_id": 2386,
+  "brand": "Scion",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Scion iA": {
+  "series_id": 3769,
+  "brand": "Scion",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Scion xA": {
+  "series_id": 2385,
+  "brand": "Scion",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Scion xB": {
+  "series_id": 2382,
+  "brand": "Scion",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Scion xD": {
+  "series_id": 2384,
+  "brand": "Scion",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Scion iM": {
+  "series_id": 3660,
+  "brand": "Scion",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Scion tC": {
+  "series_id": 3962,
+  "brand": "Scion",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Terra皮卡": {
+  "series_id": 7910,
+  "brand": "Scout",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "SVEN": {
+  "series_id": 5145,
+  "brand": "Share2Drive",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "SIN R1": {
+  "series_id": 4060,
+  "brand": "SIN CARS",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Sion": {
+  "series_id": 5313,
+  "brand": "Sono Motors",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "VISION-S": {
+  "series_id": 5572,
+  "brand": "SONY",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Spofec魅影": {
+  "series_id": 6351,
+  "brand": "Novitec",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Spofec曜影": {
+  "series_id": 6128,
+  "brand": "Novitec",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Chaos": {
+  "series_id": 6425,
+  "brand": "Spyros Panopoulos",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Tuatara": {
+  "series_id": 2398,
+  "brand": "SSC",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Ultimate": {
+  "series_id": 2399,
+  "brand": "SSC",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "STI E-RA": {
+  "series_id": 6615,
+  "brand": "斯巴鲁",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "鲲": {
+  "series_id": 6416,
+  "brand": "上汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "上海SH760": {
+  "series_id": 2982,
+  "brand": "上汽集团",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "世极": {
+  "series_id": 7388,
+  "brand": "丰田",
+  "price_text": "198.00-198.00万",
+  "price_low": 198.0,
+  "price_high": 198.0
+ },
+ "世爵C8": {
+  "series_id": 599,
+  "brand": "世爵",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "世爵D12": {
+  "series_id": 654,
+  "brand": "世爵",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "世爵B6": {
+  "series_id": 3025,
+  "brand": "世爵",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "世爵C12": {
+  "series_id": 742,
+  "brand": "世爵",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "斯达泰克-卫士": {
+  "series_id": 3849,
+  "brand": "斯达泰克",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "斯达泰克-揽胜": {
+  "series_id": 7097,
+  "brand": "斯达泰克",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "机甲龙": {
+  "series_id": 6497,
+  "brand": "沙龙汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "申龙V6": {
+  "series_id": 6367,
+  "brand": "申龙汽车",
+  "price_text": "13.88-13.88万",
+  "price_low": 13.88,
+  "price_high": 13.88
+ },
+ "申龙地上铁510": {
+  "series_id": 6854,
+  "brand": "申龙汽车",
+  "price_text": "13.58-13.58万",
+  "price_low": 13.58,
+  "price_high": 13.58
  },
  "赛德卡 野MAN": {
   "series_id": 8354,
@@ -30582,6 +30568,20 @@
   "price_low": null,
   "price_high": null
  },
+ "速达SD01": {
+  "series_id": 5869,
+  "brand": "速达电动汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "速达SA01": {
+  "series_id": 5868,
+  "brand": "速达电动汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
  "福家": {
   "series_id": 2570,
   "brand": "陕汽通家",
@@ -30606,62 +30606,6 @@
  "首望": {
   "series_id": 2783,
   "brand": "北京现代",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Model 3": {
-  "series_id": 5346,
-  "brand": "特斯拉中国",
-  "price_text": "23.55-33.95万",
-  "price_low": 23.55,
-  "price_high": 33.95
- },
- "Model Y": {
-  "series_id": 5769,
-  "brand": "特斯拉中国",
-  "price_text": "26.35-36.90万",
-  "price_low": 26.35,
-  "price_high": 36.9
- },
- "Cybercab": {
-  "series_id": 2356,
-  "brand": "特斯拉",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "赛博SUV": {
-  "series_id": 4078,
-  "brand": "特斯拉",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Robovan": {
-  "series_id": 7888,
-  "brand": "特斯拉",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Model S": {
-  "series_id": 2357,
-  "brand": "特斯拉",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "Model X": {
-  "series_id": 2664,
-  "brand": "特斯拉",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "赛博越野旅行车": {
-  "series_id": 5535,
-  "brand": "特斯拉",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
@@ -30778,6 +30722,69 @@
   "price_low": null,
   "price_high": null
  },
+ "Model 3": {
+  "series_id": 5346,
+  "brand": "特斯拉中国",
+  "price_text": "23.55-33.95万",
+  "price_low": 23.55,
+  "price_high": 33.95
+ },
+ "Model Y": {
+  "series_id": 5769,
+  "brand": "特斯拉中国",
+  "price_text": "26.35-36.90万",
+  "price_low": 26.35,
+  "price_high": 36.9
+ },
+ "Cybercab": {
+  "series_id": 2356,
+  "brand": "特斯拉",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "赛博SUV": {
+  "series_id": 4078,
+  "brand": "特斯拉",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Robovan": {
+  "series_id": 7888,
+  "brand": "特斯拉",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Model S": {
+  "series_id": 2357,
+  "brand": "特斯拉",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Model X": {
+  "series_id": 2664,
+  "brand": "特斯拉",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "赛博越野旅行车": {
+  "series_id": 5535,
+  "brand": "特斯拉",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "拓锐斯特威霆": {
+  "series_id": 6678,
+  "brand": "拓锐斯特",
+  "price_text": "76.80-76.80万",
+  "price_low": 76.8,
+  "price_high": 76.8
+ },
  "天际ME-S": {
   "series_id": 5263,
   "brand": "天际汽车",
@@ -30798,13 +30805,6 @@
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
- },
- "拓锐斯特威霆": {
-  "series_id": 6678,
-  "brand": "拓锐斯特",
-  "price_text": "76.80-76.80万",
-  "price_low": 76.8,
-  "price_high": 76.8
  },
  "HK002": {
   "series_id": 6181,
@@ -34824,15 +34824,8 @@
   "price_low": 13.48,
   "price_high": 20.23
  },
- "依维柯欧霸": {
-  "series_id": 8803,
-  "brand": "南京依维柯",
-  "price_text": "29.01-46.99万",
-  "price_low": 29.01,
-  "price_high": 46.99
- },
  "依维柯欧风": {
-  "series_id": 6706,
+  "series_id": 8803,
   "brand": "南京依维柯",
   "price_text": "22.84-29.84万",
   "price_low": 22.84,
@@ -35552,62 +35545,6 @@
   "price_low": null,
   "price_high": null
  },
- "智界S7": {
-  "series_id": 7355,
-  "brand": "LUXEED 智界",
-  "price_text": "22.98-32.98万",
-  "price_low": 22.98,
-  "price_high": 32.98
- },
- "智界R7": {
-  "series_id": 7730,
-  "brand": "LUXEED 智界",
-  "price_text": "23.98-31.98万",
-  "price_low": 23.98,
-  "price_high": 31.98
- },
- "智界RX": {
-  "series_id": 8684,
-  "brand": "LUXEED 智界",
-  "price_text": "25.98-38.98万",
-  "price_low": 25.98,
-  "price_high": 38.98
- },
- "智界V9": {
-  "series_id": 7824,
-  "brand": "LUXEED 智界",
-  "price_text": "38.98-51.98万",
-  "price_low": 38.98,
-  "price_high": 51.98
- },
- "尊界S800": {
-  "series_id": 7927,
-  "brand": "MAEXTRO 尊界",
-  "price_text": "72.80-138.80万",
-  "price_low": 72.8,
-  "price_high": 138.8
- },
- "尊界V680": {
-  "series_id": 8704,
-  "brand": "MAEXTRO 尊界",
-  "price_text": "64.80-64.80万",
-  "price_low": 64.8,
-  "price_high": 64.8
- },
- "尊界V800": {
-  "series_id": 8661,
-  "brand": "MAEXTRO 尊界",
-  "price_text": "76.60-101.60万",
-  "price_low": 76.6,
-  "price_high": 101.6
- },
- "尊界SUV": {
-  "series_id": 8812,
-  "brand": "MAEXTRO 尊界",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
  "智己L6": {
   "series_id": 7514,
   "brand": "智己汽车",
@@ -35646,34 +35583,6 @@
  "AIRO": {
   "series_id": 6167,
   "brand": "智己汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "纵横G700": {
-  "series_id": 8023,
-  "brand": "奇瑞汽车",
-  "price_text": "32.99-44.29万",
-  "price_low": 32.99,
-  "price_high": 44.29
- },
- "纵横F700": {
-  "series_id": 8024,
-  "brand": "奇瑞汽车",
-  "price_text": "31.49-35.49万",
-  "price_low": 31.49,
-  "price_high": 35.49
- },
- "纵横R700": {
-  "series_id": 8125,
-  "brand": "奇瑞汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "纵横G900": {
-  "series_id": 8022,
-  "brand": "奇瑞汽车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
@@ -35923,240 +35832,30 @@
   "price_low": null,
   "price_high": null
  },
- "中华豚": {
-  "series_id": 3289,
-  "brand": "华晨中华",
+ "VGV TX7": {
+  "series_id": 5699,
+  "brand": "中国重汽VGV",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "中华EV": {
-  "series_id": 3796,
-  "brand": "华晨中华",
+ "VGV U70": {
+  "series_id": 5392,
+  "brand": "中国重汽VGV",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "中华H220": {
-  "series_id": 2999,
-  "brand": "华晨中华",
+ "VGV U75": {
+  "series_id": 8031,
+  "brand": "中国重汽VGV",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
  },
- "中华H230": {
-  "series_id": 2770,
-  "brand": "华晨中华",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "中华H230EV": {
-  "series_id": 4309,
-  "brand": "华晨中华",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "中华C3": {
-  "series_id": 3095,
-  "brand": "华晨中华",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "中华E5": {
-  "series_id": 5401,
-  "brand": "华晨中华",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "中华H3": {
-  "series_id": 3878,
-  "brand": "华晨中华",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "中华H320": {
-  "series_id": 2857,
-  "brand": "华晨中华",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "中华H330": {
-  "series_id": 2998,
-  "brand": "华晨中华",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "中华H530": {
-  "series_id": 2323,
-  "brand": "华晨中华",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "中华骏捷FRV": {
-  "series_id": 860,
-  "brand": "华晨中华",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "中华骏捷FSV": {
-  "series_id": 825,
-  "brand": "华晨中华",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "中华骏捷": {
-  "series_id": 411,
-  "brand": "华晨中华",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "中华尊驰": {
-  "series_id": 130,
-  "brand": "华晨中华",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "中华V3": {
-  "series_id": 3530,
-  "brand": "华晨中华",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "中华V5": {
-  "series_id": 2294,
-  "brand": "华晨中华",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "中华V6": {
-  "series_id": 4498,
-  "brand": "华晨中华",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "中华V7": {
-  "series_id": 4503,
-  "brand": "华晨中华",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "中华V9": {
-  "series_id": 5356,
-  "brand": "华晨中华",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "中华酷宝": {
-  "series_id": 490,
-  "brand": "华晨中华",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "搏胜": {
-  "series_id": 7519,
-  "brand": "中国重汽",
-  "price_text": "9.68-19.18万",
-  "price_low": 9.68,
-  "price_high": 19.18
- },
- "先锋官V": {
-  "series_id": 7767,
-  "brand": "中国重汽",
-  "price_text": "11.68-22.88万",
-  "price_low": 11.68,
-  "price_high": 22.88
- },
- "先锋官V EV": {
-  "series_id": 8034,
-  "brand": "中国重汽",
-  "price_text": "27.28-35.58万",
-  "price_low": 27.28,
-  "price_high": 35.58
- },
- "中通T7": {
-  "series_id": 8221,
-  "brand": "中通客车",
-  "price_text": "15.28-15.28万",
-  "price_low": 15.28,
-  "price_high": 15.28
- },
- "欧尔法": {
-  "series_id": 8139,
-  "brand": "智锐汽车",
-  "price_text": "76.00-79.00万",
-  "price_low": 76.0,
-  "price_high": 79.0
- },
- "欧冰": {
-  "series_id": 8682,
-  "brand": "智锐汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "OBBIN星海": {
-  "series_id": 6698,
-  "brand": "智锐汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "OBBIN星河": {
-  "series_id": 6697,
-  "brand": "智锐汽车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "知豆彩虹": {
-  "series_id": 7577,
-  "brand": "知豆电动车",
-  "price_text": "3.59-6.09万",
-  "price_low": 3.59,
-  "price_high": 6.09
- },
- "知豆": {
-  "series_id": 3497,
-  "brand": "知豆电动车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "知豆D1": {
-  "series_id": 3706,
-  "brand": "知豆电动车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "知豆D2": {
-  "series_id": 3827,
-  "brand": "知豆电动车",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "知豆D3": {
-  "series_id": 4597,
-  "brand": "知豆电动车",
+ "VGV VX7": {
+  "series_id": 6242,
+  "brand": "中国重汽VGV",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
@@ -36308,6 +36007,251 @@
   "price_low": null,
   "price_high": null
  },
+ "中华豚": {
+  "series_id": 3289,
+  "brand": "华晨中华",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "中华EV": {
+  "series_id": 3796,
+  "brand": "华晨中华",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "中华H220": {
+  "series_id": 2999,
+  "brand": "华晨中华",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "中华H230": {
+  "series_id": 2770,
+  "brand": "华晨中华",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "中华H230EV": {
+  "series_id": 4309,
+  "brand": "华晨中华",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "中华C3": {
+  "series_id": 3095,
+  "brand": "华晨中华",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "中华E5": {
+  "series_id": 5401,
+  "brand": "华晨中华",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "中华H3": {
+  "series_id": 3878,
+  "brand": "华晨中华",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "中华H320": {
+  "series_id": 2857,
+  "brand": "华晨中华",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "中华H330": {
+  "series_id": 2998,
+  "brand": "华晨中华",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "中华H530": {
+  "series_id": 2323,
+  "brand": "华晨中华",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "中华骏捷FRV": {
+  "series_id": 860,
+  "brand": "华晨中华",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "中华骏捷FSV": {
+  "series_id": 825,
+  "brand": "华晨中华",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "中华骏捷": {
+  "series_id": 411,
+  "brand": "华晨中华",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "中华尊驰": {
+  "series_id": 130,
+  "brand": "华晨中华",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "中华V3": {
+  "series_id": 3530,
+  "brand": "华晨中华",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "中华V5": {
+  "series_id": 2294,
+  "brand": "华晨中华",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "中华V6": {
+  "series_id": 4498,
+  "brand": "华晨中华",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "中华V7": {
+  "series_id": 4503,
+  "brand": "华晨中华",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "中华V9": {
+  "series_id": 5356,
+  "brand": "华晨中华",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "中华酷宝": {
+  "series_id": 490,
+  "brand": "华晨中华",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "知豆彩虹": {
+  "series_id": 7577,
+  "brand": "知豆电动车",
+  "price_text": "3.59-6.09万",
+  "price_low": 3.59,
+  "price_high": 6.09
+ },
+ "知豆": {
+  "series_id": 3497,
+  "brand": "知豆电动车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "知豆D1": {
+  "series_id": 3706,
+  "brand": "知豆电动车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "知豆D2": {
+  "series_id": 3827,
+  "brand": "知豆电动车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "知豆D3": {
+  "series_id": 4597,
+  "brand": "知豆电动车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Next": {
+  "series_id": 3816,
+  "brand": "华晨宝马",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "之诺1E": {
+  "series_id": 3237,
+  "brand": "华晨宝马",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "之诺60H": {
+  "series_id": 4146,
+  "brand": "华晨宝马",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "自游家NV": {
+  "series_id": 6568,
+  "brand": "大乘汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Aurora": {
+  "series_id": 8725,
+  "brand": "Zenvo",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "Zenvo": {
+  "series_id": 2602,
+  "brand": "Zenvo",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "搏胜": {
+  "series_id": 7519,
+  "brand": "中国重汽",
+  "price_text": "9.68-19.18万",
+  "price_low": 9.68,
+  "price_high": 19.18
+ },
+ "先锋官V": {
+  "series_id": 7767,
+  "brand": "中国重汽",
+  "price_text": "11.68-22.88万",
+  "price_low": 11.68,
+  "price_high": 22.88
+ },
+ "先锋官V EV": {
+  "series_id": 8034,
+  "brand": "中国重汽",
+  "price_text": "27.28-35.58万",
+  "price_low": 27.28,
+  "price_high": 35.58
+ },
  "游牧时代": {
   "series_id": 8374,
   "brand": "中意房车",
@@ -36357,65 +36301,37 @@
   "price_low": null,
   "price_high": null
  },
- "Next": {
-  "series_id": 3816,
-  "brand": "华晨宝马",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
+ "中通T7": {
+  "series_id": 8221,
+  "brand": "中通客车",
+  "price_text": "15.28-15.28万",
+  "price_low": 15.28,
+  "price_high": 15.28
  },
- "之诺1E": {
-  "series_id": 3237,
-  "brand": "华晨宝马",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
+ "尊界S800": {
+  "series_id": 7927,
+  "brand": "MAEXTRO 尊界",
+  "price_text": "72.80-138.80万",
+  "price_low": 72.8,
+  "price_high": 138.8
  },
- "之诺60H": {
-  "series_id": 4146,
-  "brand": "华晨宝马",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
+ "尊界V680": {
+  "series_id": 8704,
+  "brand": "MAEXTRO 尊界",
+  "price_text": "64.80-64.80万",
+  "price_low": 64.8,
+  "price_high": 64.8
  },
- "Aurora": {
-  "series_id": 8725,
-  "brand": "Zenvo",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
+ "尊界V800": {
+  "series_id": 8661,
+  "brand": "MAEXTRO 尊界",
+  "price_text": "76.60-101.60万",
+  "price_low": 76.6,
+  "price_high": 101.6
  },
- "Zenvo": {
-  "series_id": 2602,
-  "brand": "Zenvo",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "VGV TX7": {
-  "series_id": 5699,
-  "brand": "中国重汽VGV",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "VGV U70": {
-  "series_id": 5392,
-  "brand": "中国重汽VGV",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "VGV U75": {
-  "series_id": 8031,
-  "brand": "中国重汽VGV",
-  "price_text": "暂无",
-  "price_low": null,
-  "price_high": null
- },
- "VGV VX7": {
-  "series_id": 6242,
-  "brand": "中国重汽VGV",
+ "尊界SUV": {
+  "series_id": 8812,
+  "brand": "MAEXTRO 尊界",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
@@ -36437,6 +36353,62 @@
  "智点K201": {
   "series_id": 6434,
   "brand": "智点汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "智界S7": {
+  "series_id": 7355,
+  "brand": "LUXEED 智界",
+  "price_text": "22.98-32.98万",
+  "price_low": 22.98,
+  "price_high": 32.98
+ },
+ "智界R7": {
+  "series_id": 7730,
+  "brand": "LUXEED 智界",
+  "price_text": "23.98-31.98万",
+  "price_low": 23.98,
+  "price_high": 31.98
+ },
+ "智界RX": {
+  "series_id": 8684,
+  "brand": "LUXEED 智界",
+  "price_text": "25.98-38.98万",
+  "price_low": 25.98,
+  "price_high": 38.98
+ },
+ "智界V9": {
+  "series_id": 7824,
+  "brand": "LUXEED 智界",
+  "price_text": "38.98-51.98万",
+  "price_low": 38.98,
+  "price_high": 51.98
+ },
+ "欧尔法": {
+  "series_id": 8139,
+  "brand": "智锐汽车",
+  "price_text": "76.00-79.00万",
+  "price_low": 76.0,
+  "price_high": 79.0
+ },
+ "欧冰": {
+  "series_id": 8682,
+  "brand": "智锐汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "OBBIN星海": {
+  "series_id": 6698,
+  "brand": "智锐汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "OBBIN星河": {
+  "series_id": 6697,
+  "brand": "智锐汽车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
@@ -36483,9 +36455,30 @@
   "price_low": null,
   "price_high": null
  },
- "自游家NV": {
-  "series_id": 6568,
-  "brand": "大乘汽车",
+ "纵横G700": {
+  "series_id": 8023,
+  "brand": "奇瑞汽车",
+  "price_text": "32.99-44.29万",
+  "price_low": 32.99,
+  "price_high": 44.29
+ },
+ "纵横F700": {
+  "series_id": 8024,
+  "brand": "奇瑞汽车",
+  "price_text": "31.49-35.49万",
+  "price_low": 31.49,
+  "price_high": 35.49
+ },
+ "纵横R700": {
+  "series_id": 8125,
+  "brand": "奇瑞汽车",
+  "price_text": "暂无",
+  "price_low": null,
+  "price_high": null
+ },
+ "纵横G900": {
+  "series_id": 8022,
+  "brand": "奇瑞汽车",
   "price_text": "暂无",
   "price_low": null,
   "price_high": null
