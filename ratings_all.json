@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "generated_at": "2026-12-10T23:25:37+08:00",
+  "generated_at": "2026-12-12T00:21:51+08:00",
   "price_fetched_at": "2026-08-30",
   "sources": {
    "c_iasi": "ciasi.org.cn（中保研）",
@@ -19,7 +19,7 @@
    "c_icap": 0,
    "c_gcap": 0
   },
-  "scraped_at": "2026-12-10T23:25:37+08:00"
+  "scraped_at": "2026-12-12T00:21:51+08:00"
  },
  "orgs": {
   "c_iasi": [
@@ -1624,9 +1624,9 @@
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-748.html",
     "msrp_guide": {
-     "low": 144.89,
-     "high": 144.89,
-     "text": "144.89-144.89万",
+     "low": 59.8,
+     "high": 74.8,
+     "text": "59.80-74.80万",
      "source": "autohome",
      "fetched_at": "2026-08-30"
     }
@@ -1771,7 +1771,13 @@
     "repairability": "A",
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-764.html",
-    "msrp_guide": null
+    "msrp_guide": {
+     "low": 15.09,
+     "high": 19.59,
+     "text": "15.09-19.59万",
+     "source": "autohome",
+     "fetched_at": "2026-08-30"
+    }
    },
    {
     "brand": "福特",
@@ -2022,9 +2028,9 @@
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-778.html",
     "msrp_guide": {
-     "low": 19.69,
-     "high": 20.49,
-     "text": "19.69-20.49万",
+     "low": 22.99,
+     "high": 25.99,
+     "text": "22.99-25.99万",
      "source": "autohome",
      "fetched_at": "2026-08-30"
     }
@@ -2892,9 +2898,9 @@
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-839.html",
     "msrp_guide": {
-     "low": 43.08,
-     "high": 49.78,
-     "text": "43.08-49.78万",
+     "low": 34.98,
+     "high": 46.28,
+     "text": "34.98-46.28万",
      "source": "autohome",
      "fetched_at": "2026-08-30"
     }
@@ -3000,9 +3006,9 @@
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-845.html",
     "msrp_guide": {
-     "low": 19.69,
-     "high": 20.49,
-     "text": "19.69-20.49万",
+     "low": 22.99,
+     "high": 25.99,
+     "text": "22.99-25.99万",
      "source": "autohome",
      "fetched_at": "2026-08-30"
     }
