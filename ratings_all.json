@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "generated_at": "2026-12-27T15:11:57+08:00",
+  "generated_at": "2026-12-28T16:02:22+08:00",
   "price_fetched_at": "2026-08-30",
   "sources": {
    "c_iasi": "ciasi.org.cn（中保研）",
@@ -19,7 +19,7 @@
    "c_icap": 0,
    "c_gcap": 0
   },
-  "scraped_at": "2026-12-27T15:11:57+08:00"
+  "scraped_at": "2026-12-28T16:02:22+08:00"
  },
  "orgs": {
   "c_iasi": [
@@ -235,7 +235,13 @@
     "repairability": "G",
     "nev_special": "G",
     "detail_url": "https://ciasi.org.cn/products/show-1000.html",
-    "msrp_guide": null
+    "msrp_guide": {
+     "low": 38.28,
+     "high": 45.88,
+     "text": "38.28-45.88万",
+     "source": "autohome",
+     "fetched_at": "2026-08-30"
+    }
    },
    {
     "brand": "理想",
@@ -723,7 +729,13 @@
     "repairability": "G",
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-980.html",
-    "msrp_guide": null
+    "msrp_guide": {
+     "low": 19.28,
+     "high": 25.48,
+     "text": "19.28-25.48万",
+     "source": "autohome",
+     "fetched_at": "2026-08-30"
+    }
    },
    {
     "brand": "东风日产",
