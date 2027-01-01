@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "generated_at": "2026-12-31T15:59:21+08:00",
+  "generated_at": "2027-01-01T16:12:42+08:00",
   "price_fetched_at": "2026-08-30",
   "sources": {
    "c_iasi": "ciasi.org.cn（中保研）",
@@ -19,7 +19,7 @@
    "c_icap": 0,
    "c_gcap": 0
   },
-  "scraped_at": "2026-12-31T15:59:21+08:00"
+  "scraped_at": "2027-01-01T16:12:42+08:00"
  },
  "orgs": {
   "c_iasi": [
@@ -136,9 +136,9 @@
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-995.html",
     "msrp_guide": {
-     "low": 19.89,
-     "high": 25.99,
-     "text": "19.89-25.99万",
+     "low": 21.79,
+     "high": 22.99,
+     "text": "21.79-22.99万",
      "source": "autohome",
      "fetched_at": "2026-08-30"
     }
@@ -351,8 +351,8 @@
     "detail_url": "https://ciasi.org.cn/products/show-1012.html",
     "msrp_guide": {
      "low": 23.35,
-     "high": 38.99,
-     "text": "23.35-38.99万",
+     "high": 40.99,
+     "text": "23.35-40.99万",
      "source": "autohome",
      "fetched_at": "2026-08-30"
     }
@@ -590,9 +590,9 @@
     "nev_special": "-- **",
     "detail_url": "https://ciasi.org.cn/products/show-903.html",
     "msrp_guide": {
-     "low": 13.98,
-     "high": 15.68,
-     "text": "13.98-15.68万",
+     "low": 18.98,
+     "high": 24.98,
+     "text": "18.98-24.98万",
      "source": "autohome",
      "fetched_at": "2026-08-30"
     }
@@ -730,9 +730,9 @@
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-980.html",
     "msrp_guide": {
-     "low": 19.28,
+     "low": 22.18,
      "high": 25.48,
-     "text": "19.28-25.48万",
+     "text": "22.18-25.48万",
      "source": "autohome",
      "fetched_at": "2026-08-30"
     }
@@ -1865,8 +1865,8 @@
     "detail_url": "https://ciasi.org.cn/products/show-768.html",
     "msrp_guide": {
      "low": 28.98,
-     "high": 32.98,
-     "text": "28.98-32.98万",
+     "high": 30.98,
+     "text": "28.98-30.98万",
      "source": "autohome",
      "fetched_at": "2026-08-30"
     }
@@ -2718,9 +2718,9 @@
     "nev_special": "--",
     "detail_url": "https://ciasi.org.cn/products/show-827.html",
     "msrp_guide": {
-     "low": 39.69,
-     "high": 47.49,
-     "text": "39.69-47.49万",
+     "low": 27.99,
+     "high": 37.99,
+     "text": "27.99-37.99万",
      "source": "autohome",
      "fetched_at": "2026-08-30"
     }
